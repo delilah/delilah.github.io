@@ -1,171 +1,121 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
-  <title>Anne Frank: BookCase for Tolerance (AR) Project</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="AR experience exploring tolerance and history through interactive storytelling.">
-  <link id="stylesheet" rel="stylesheet" type="text/css" href="../light.css">
-  <link rel="stylesheet" type="text/css" href="../theme-switch.css">
-  <script src="../gsap.min.js"></script>
-  <script src="../js/data.js"></script>
+  <meta name="description" content="The Bookcase for Tolerance: mobile AR experience for the Anne Frank House exploring tolerance and history">
+  <title>Anne Frank House: The Bookcase for Tolerance - Delilah Pavoni</title>
+  <link rel="icon" type="image/png" href="../img/header.png">
+  <link rel="stylesheet" href="../redesign.css">
 </head>
 <body>
-  <div class="frame">
-    <header class="header" role="banner">
-      <div class="logo-container">
-        <img id="glowing" src="../img/glow.png" class="glowing" alt="spooky glow decorative" aria-hidden="true">
-        <a href="../index.html" class="logo-link" aria-label="Home">
-          <img src="../img/header.png" alt="Pixel portrait of Delilah">
-        </a>
-      </div>
-      <div aria-label="Site owner name">Delilah Pavoni</div>
-      <label class="switch" aria-label="Toggle dark mode">
-        <input type="checkbox" id="theme-switch" aria-checked="false" role="switch">
-        <span class="slider round"></span>
-      </label>
-    </header>
+  <a class="skip-link" href="#top">Skip to content</a>
+  <header class="topbar">
+    <div class="page topbar-inner">
+      <a class="identity" href="../index.html" aria-label="Home">
+        <span class="logo-wrap">
+          <img id="logo-portrait" src="../img/header.png" width="150" height="150" alt="">
+          <img id="glowing" class="glow-eyes" src="../img/glow.png" alt="" aria-hidden="true">
+        </span>
+        <span>Delilah Pavoni</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="../projects.html">Work</a>
+        <a href="../projects.html#play">Play</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch colour theme" aria-pressed="false"><span class="theme-knob" aria-hidden="true"></span></button>
+      </nav>
+    </div>
+  </header>
 
-    <main>
-      <section class="HERO-block" aria-labelledby="hero-title">
-        <h3 id="hero-title">Game/XR/Unity Developer | Creative Technologist | Interactive Installations | Designing and Crafting Playful Experiences</h3>
+  <main id="top" tabindex="-1">
+    <div class="page">
+      <section class="section-body detail-hero" aria-labelledby="project-title">
+        <p class="back-link"><a href="../projects.html">&larr; Back to the full portfolio</a></p>
+        <h1 id="project-title">Anne Frank House: The Bookcase for Tolerance</h1>
+        <p class="detail-lede">Mobile AR experience for the Anne Frank House, connecting Anne Frank's story with contemporary accounts through interactive storytelling.</p>
+
+        <dl class="spec-strip">
+          <div class="spec-row"><dt>Role</dt><dd>Developer</dd></div>
+          <div class="spec-row"><dt>Awards</dt><dd>43 international awards, incl. 2 Webby Awards and a D&AD Yellow Pencil</dd></div>
+          <div class="spec-row"><dt>Tech</dt><dd>AR, Unity, Photogrammetry</dd></div>
+          <div class="spec-row"><dt>Platform</dt><dd>Mobile AR</dd></div>
+          <div class="spec-row"><dt>Studio</dt><dd>Monks, for Innocean Berlin and the Anne Frank House</dd></div>
+        </dl>
+
+
+        <div class="detail-media">
+          <video controls preload="metadata" poster="../img/projects/annefrank/annefrank.jpg">
+            <source src="../img/projects/annefrank/annefrank_house.mp4" type="video/mp4">
+          </video>
+        </div>
       </section>
+    </div>
 
-      <div class="content-column">
-        <p><a href="../projects.html" class="btn secondary">← Back to Projects</a></p>
-      </div>
-    </main>
-  </div>
+    <div class="stripe">
+      <div class="page">
+        <section class="section-body" aria-labelledby="desc-title">
+          <div class="section-head"><h2 id="desc-title">About the project</h2></div>
+          <div class="prose">
+            <p>The Bookcase for Tolerance is an augmented reality app developed with Innocean for the Anne Frank House, launched on the UNESCO International Day for Tolerance in November 2021. Part of the #DontHateEducate campaign, it connects Anne Frank's story with contemporary experiences of discrimination. You can <a href="https://www.youtube.com/watch?v=Ii_9aDfuomY" target="_blank" rel="noopener">view the official trailer on YouTube</a>.</p>
+            <p>The app opens a digital model of Anne's bookcase, the one that hid the entrance to the Secret Annex, and uses it as a portal into five rooms: Anne's own and those of Dalit, Mees, Kuei and Majd, four young adults facing antisemitism, racism and prejudice today. Each room was recreated through photogrammetry as an immersive 3D environment, scanned down to the personal objects visitors can interact with while listening to each occupant's story.</p>
+            <p>The project won 43 international awards within a year of launch, including two Webby Awards, a D&AD Yellow Pencil and a Cannes Lion, plus FWA of the Day. It marked the first time Anne Frank's room could be experienced in augmented reality.</p>
+            <p>I worked on this project as a developer, building the AR experience together with the rest of the team.</p>
+          </div>
+          <div class="detail-actions">
+            <a class="btn secondary" href="https://www.annefrank.org/en/about-us/news-and-press/news/2022/5/16/app-anne-frank-house-wins-two-webby-awards/" target="_blank" rel="noopener">Anne Frank House: two Webby Awards</a>
+            <a class="btn secondary" href="https://winners.webbyawards.com/2022/apps-mobile-voice/apps-mobile-features/best-use-of-augmented-reality/194916/the-bookcase-for-tolerance" target="_blank" rel="noopener">Webby Awards winner page</a>
+            <a class="btn secondary" href="https://legacy.thefwa.com/cases/anne-frank-house-the-bookcase-for-tolerance" target="_blank" rel="noopener">FWA case</a>
+          </div>
 
-  <div class="bg-section">
-    <div class="frame">
-      <div class="INTRO-block">
-        <div class="content-column">
-          <h1>Anne Frank House: The Bookcase for Tolerance</h1>
-          <p class="hero-sub">AR experience exploring tolerance and history through interactive storytelling.</p>
-        </div>
+        </section>
       </div>
     </div>
-  </div>
 
-  <div class="frame">
-    <main>
-      <div class="WORK-block">
-        <div class="content-column">
-          <div class="text-title"><h2>Video</h2></div>
-          <div class="text-container">
-            <div class="video-container">
-              <video class="hero-video" preload="metadata" poster="../img/projects/annefrank.jpg" loop muted>
-                <source src="../img/projects/annefrank/annefrank_house.mp4" type="video/mp4">
-              </video>
-              <div class="play-button-overlay">
-                <svg viewBox="0 0 24 24" width="72" height="72">
-                  <path d="M8 5v14l11-7z" fill="white" fill-opacity="0.9"/>
-                </svg>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="WORK-block">
-        <div class="content-column">
-          <div class="text-title"><h2>Description</h2></div>
-          <div class="text-container">
-            <p>Photogrammetry and AR technology have been used to recreate Anne Frank’s room and those of four other adolescents as immersive 3D environments. </p> 
-            <p>Developed with Innocean for the Anne Frank House, the AR app lets visitors open a digital model of Anne’s bookcase, step into these scanned spaces, and interact with personal objects while listening to stories of discrimination and resilience. </p>
-            <p>Part of the #DontHateEducate campaign, the project uses spatial scanning and augmented reality to connect history with contemporary experiences of intolerance.</p>
-            <ul>
-              <li>Awards: FWA of the Day</li>
-              <li>Tech: AR, Unity, Photogrammetry</li>
-              <li>Platform: Mobile AR</li>
-              <li>Studio: Monks</li>
-            </ul>
-            <p>
-              <a class="btn small" href="https://thefwa.com/cases/anne-frank-house-the-bookcase-for-tolerance" target="_blank" rel="noopener">FWA case</a>
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <div class="WORK-block">
-        <div class="content-column">
-          <div class="text-title"><h2>Gallery</h2></div>
-          <div class="work-grid">
-            <article class="card">
-              <img src="../img/projects/annefrank.jpg" alt="Anne Frank AR experience">
-            </article>
-            <article class="card">
-              <img src="../img/projects/annefrank/annefrank_1.png" alt="Anne Frank AR experience">
-            </article>
-            <article class="card">
-              <img src="../img/projects/annefrank/annefrank_2.png" alt="Anne Frank AR experience">
-            </article>
-            <article class="card">
-              <img src="../img/projects/annefrank/annefrank_3.png" alt="Anne Frank AR experience">
-            </article>
-          </div>
-        </div>
-      </div>
-
-      <div class="content-column">
-        <p><a href="../projects.html" class="btn secondary">← Back to Projects</a></p>
-      </div>
-      
-    </main>
-  </div>
-
-  <div class="footer-section">
-    <footer class="footer" role="contentinfo">
-      <div class="content-column">
-        <img id="heart" src="../img/heart.png" alt="Pixel heart">
-        <p>Thanks for visiting my page!</p>
-        <p>Contact me via <a href="https://www.linkedin.com/in/delilah" target="_blank" rel="noopener">LinkedIn</a> or <a href="../index.html#contact-title">email</a>.</p>
-      </div>
-    </footer>
-  </div>
-
-  <div class="footer-credits">
-    <div class="content-column">
-      <p>Amazing illustrations by <a href="https://www.instagram.com/patrick_macchi" target="_blank" rel="noopener">Patrick Macchi</a><br> Social Icons by <a href="https://icons8.com/" target="_blank" rel="noopener">Icons8</a></p>
+    <div class="page">
+      <nav class="pn-nav" aria-label="More projects"></nav>
     </div>
-  </div>
+  </main>
 
+  <div data-contact-strip class="page"></div>
+  <footer class="footer" data-footer data-base="../"></footer>
+
+  <script src="../js/project-nav.js"></script>
+  <script src="../js/site-partials.js"></script>
+  <script src="../gsap.min.js"></script>
   <script>
-    var currentTheme = localStorage.getItem('theme') || 'light';
-    document.documentElement.setAttribute('data-theme', currentTheme);
-    document.getElementById('stylesheet').href = '../' + currentTheme + '.css';
-    var isDarkThemeActive = currentTheme === 'dark';
-    var themeSwitch = document.getElementById('theme-switch');
-    themeSwitch.checked = isDarkThemeActive;
-    themeSwitch.addEventListener('change', function (event) {
-      if (event.target.checked) {
-        document.documentElement.setAttribute('data-theme', 'dark');
-        document.getElementById('stylesheet').href = '../dark.css';
-        isDarkThemeActive = true;
-        localStorage.setItem('theme', 'dark');
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        document.getElementById('stylesheet').href = '../light.css';
-        isDarkThemeActive = false;
-        localStorage.setItem('theme', 'light');
-      }
-      restartGlowingAnimation();
+    var root = document.documentElement;
+    var toggle = document.querySelector('.theme-toggle');
+    var theme = localStorage.getItem('theme') || 'light';
+    function applyTheme(next) {
+      root.setAttribute('data-theme', next);
+      toggle.setAttribute('aria-pressed', next === 'dark' ? 'true' : 'false');
+    }
+    applyTheme(theme);
+    toggle.addEventListener('click', function () {
+      theme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      localStorage.setItem('theme', theme);
+      applyTheme(theme);
+      startGlowingAnimation();
     });
 
-    // Heart pulse
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
     const heart = document.getElementById('heart');
-    const pulseHeartTL = gsap.timeline({ repeat: -1, yoyo: true, repeatDelay: 3 });
+    const pulseHeartTL = gsap.timeline({ repeat: -1, yoyo: true, repeatDelay: 3, paused: true });
     pulseHeartTL.to(heart, 0.3, { scale: 1.2, ease: Power1.easeInOut })
       .to(heart, 0.3, { scale: 1, ease: Power1.easeInOut })
       .to(heart, 0.3, { scale: 1.2, ease: Power1.easeInOut })
       .to(heart, 0.3, { scale: 1, ease: Power1.easeInOut });
+    if (!prefersReduced) { pulseHeartTL.play(); }
 
-    // Dark-mode glow
     const glowing = document.getElementById('glowing');
     let glowingTL;
+    function isDark() { return root.getAttribute('data-theme') === 'dark'; }
     function startGlowingAnimation() {
-      if (isDarkThemeActive) {
+      if (prefersReduced) { return; }
+      if (isDark()) {
         if (!glowingTL) {
           glowingTL = gsap.timeline();
           glowingTL.set('#glowing', { opacity: 0 });
@@ -180,10 +130,12 @@
         gsap.set('#glowing', { opacity: 0 });
       }
     }
-    startGlowingAnimation();
     function restartGlowingAnimation() { startGlowingAnimation(); setTimeout(restartGlowingAnimation, 5000); }
-    restartGlowingAnimation();
+    if (!prefersReduced) { restartGlowingAnimation(); }
   </script>
-  <script src="../js/video-player.js"></script>
+  <script src="../js/motion-control.js"></script>
+  <script src="../js/bat.js"></script>
+  <script src="../js/fireflies.js"></script>
+  <script src="../js/cats.js"></script>
 </body>
 </html>

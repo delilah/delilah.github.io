@@ -1,176 +1,134 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
-  <title>Eden Unearthed (VR) Project</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="VR game tied to Netflix's Eden. FWA of the Day.">
-  <link rel="stylesheet" type="text/css" href="../theme-switch.css">
-  <script src="../gsap.min.js"></script>
-  <script src="../js/data.js"></script>
-  <link id="stylesheet" rel="stylesheet" type="text/css" href="../light.css">
+  <meta name="description" content="A free VR game for the Netflix anime Eden: ride a motorbike through a post-human world, collect apples for biofuel and chase a global high score.">
+  <title>Netflix: Eden Unearthed (VR) - Delilah Pavoni</title>
+  <link rel="icon" type="image/png" href="../img/header.png">
+  <link rel="stylesheet" href="../redesign.css">
 </head>
 <body>
-  <div class="frame">
-    <header class="header" role="banner">
-      <div class="logo-container">
-        <img id="glowing" src="../img/glow.png" class="glowing" alt="spooky glow decorative" aria-hidden="true">
-        <a href="../index.html" class="logo-link" aria-label="Home">
-          <img src="../img/header.png" alt="Pixel portrait of Delilah">
-        </a>
-      </div>
-      <div aria-label="Site owner name">Delilah Pavoni</div>
-      <label class="switch" aria-label="Toggle dark mode">
-        <input type="checkbox" id="theme-switch" aria-checked="false" role="switch">
-        <span class="slider round"></span>
-      </label>
-    </header>
+  <a class="skip-link" href="#top">Skip to content</a>
+  <header class="topbar">
+    <div class="page topbar-inner">
+      <a class="identity" href="../index.html" aria-label="Home">
+        <span class="logo-wrap">
+          <img id="logo-portrait" src="../img/header.png" width="150" height="150" alt="">
+          <img id="glowing" class="glow-eyes" src="../img/glow.png" alt="" aria-hidden="true">
+        </span>
+        <span>Delilah Pavoni</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="../projects.html">Work</a>
+        <a href="../projects.html#play">Play</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch colour theme" aria-pressed="false"><span class="theme-knob" aria-hidden="true"></span></button>
+      </nav>
+    </div>
+  </header>
 
-    <main>
-      <section class="HERO-block" aria-labelledby="hero-title">
-        <h3 id="hero-title">Game/XR/Unity Developer | Creative Technologist | Interactive Installations | Designing and Crafting Playful Experiences</h3>
+  <main id="top" tabindex="-1">
+    <div class="page">
+      <section class="section-body detail-hero" aria-labelledby="project-title">
+        <p class="back-link"><a href="../projects.html">&larr; Back to the full portfolio</a></p>
+        <h1 id="project-title">Netflix: Eden Unearthed (VR)</h1>
+        <p class="detail-lede">A free VR game for the Netflix anime Eden: ride a motorbike through a post-human world, collect apples for biofuel and chase a global high score.</p>
+
+        <dl class="spec-strip">
+          <div class="spec-row"><dt>Role</dt><dd>Developer</dd></div>
+          <div class="spec-row"><dt>Awards</dt><dd>FWA of the Day (12 Nov 2021)</dd></div>
+          <div class="spec-row"><dt>Tech</dt><dd>Unity, Oculus SDK</dd></div>
+          <div class="spec-row"><dt>Platform</dt><dd>VR headsets (Oculus Quest and Oculus Quest 2)</dd></div>
+          <div class="spec-row"><dt>Studio</dt><dd>Monks</dd></div>
+        </dl>
+
+
+        <div class="detail-media">
+          <video controls preload="metadata" poster="../img/projects/eden/Eden_Unearthed.jpg">
+            <source src="../img/projects/eden/eden_video.mp4" type="video/mp4">
+          </video>
+        </div>
       </section>
+    </div>
 
-      <div class="content-column">
-        <p><a href="../projects.html" class="btn secondary">← Back to Projects</a></p>
-      </div>
-    </main>
-  </div>
+    <div class="stripe">
+      <div class="page">
+        <section class="section-body" aria-labelledby="desc-title">
+          <div class="section-head"><h2 id="desc-title">About the project</h2></div>
+          <div class="prose">
+<p>Eden Unearthed is a free VR game for the Netflix anime series Eden: you ride a motorbike along an endless track, collect apples for biofuel and piece together the world's story from the robots you meet along the way. Cel-shaded 3D characters move through 2D painted backdrops that echo the show's art style.</p>
+            <p>The release became a small piece of Netflix trivia. The game appeared quietly on the Oculus store months before Netflix Games existed, and the press briefly mistook it for Netflix's entry into gaming: it was covered internationally from UploadVR to Engadget, until Netflix itself clarified it was a marketing piece for the series. Part of the mystery was timing: it had shipped on App Lab less than three months after the channel itself launched. It is still freely available on the Meta store today.</p>
+            <p>I worked on the game as a developer in a small team, contributing across the build rather than owning a single system. I implemented the holographic Data Disc that plays back the game's narrative video and audio logs, experimented with the apples' behaviour before the final gameplay was locked, took part in the team's VR comfort tests on the bike handling, and contributed level design.</p>
+            <p><strong class="key-call"><span class="key-call-label">Key call:</span> I implemented and shipped the Oculus leaderboard integration behind the global high score chase.</strong></p>
+          </div>
+          <div class="detail-actions">
+            <a class="btn primary" href="https://www.meta.com/experiences/eden-unearthed-app-lab/3632378823549307/" target="_blank" rel="noopener">Get it free on the Meta store</a>
+            <a class="btn secondary" href="https://sidequestvr.com/app/5383/eden-unearthed-app-lab" target="_blank" rel="noopener">Also on SideQuest</a>
+            <a class="btn secondary" href="https://www.uploadvr.com/netflix-eden-unearthed-app-lab/" target="_blank" rel="noopener">Press: UploadVR</a>
+            <a class="btn secondary" href="https://www.engadget.com/netflix-eden-unearthed-vr-oculus-214541602.html" target="_blank" rel="noopener">Press: Engadget</a>
+            <a class="btn secondary" href="https://legacy.thefwa.com/cases/eden-unearthed-vr-game" target="_blank" rel="noopener">FWA case</a>
+          </div>
 
-  <div class="bg-section">
-    <div class="frame">
-      <div class="INTRO-block">
-        <div class="content-column">
-          <h1>Netflix: Eden Unearthed (VR)</h1>
-          <p class="hero-sub">Explore Netflix's Eden universe in VR. This immersive experience brings the animated series to life through interactive environments and engaging mechanics that complement the show's narrative themes.</p>
-        </div>
+        </section>
       </div>
     </div>
-  </div>
-
-  <div class="frame">
-    <main>
-      <div class="WORK-block">
-        <div class="content-column">
-          <div class="text-title"><h2>Video</h2></div>
-          <div class="text-container">
-            <div class="video-container">
-              <video class="hero-video" preload="metadata" poster="../img/projects/Eden_Unearthed.jpg" loop muted>
-                <source src="../img/projects/eden/eden_video.mp4" type="video/mp4">
-              </video>
-              <div class="play-button-overlay">
-                <svg viewBox="0 0 24 24" width="72" height="72">
-                  <path d="M8 5v14l11-7z" fill="white" fill-opacity="0.9"/>
-                </svg>
-              </div>
-            </div>
-          </div>
+    <div class="page">
+      <section class="section-body" aria-labelledby="gallery-title">
+        <div class="section-head"><h2 id="gallery-title">Gallery</h2></div>
+        <div class="gallery-grid">
+          <a href="../img/projects/eden/Eden_Unearthed.jpg" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/eden/Eden_Unearthed.jpg" alt="Key art: the robot and the bike against the fields of the post-human world"></a>
+          <a href="../img/projects/eden/eden_1.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/eden/eden_1.png" alt="The Data Disc in action: a holographic panel playing one of the world's video logs mid-ride"></a>
+          <a href="../img/projects/eden/eden_2.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/eden/eden_2.png" alt="First person on the bike: apples scattered across the track through the orchards"></a>
         </div>
-      </div>
-
-      <div class="WORK-block">
-        <div class="content-column">
-          <div class="text-title"><h2>Description</h2></div>
-          <div class="text-container">
-            <p>Explore Netflix's Eden universe in VR through "Eden Unearthed", a free VR game/experience for the Oculus Quest 2 based on the anime series Eden. <br>
-            Gameplay: Ride a bike in a post-human future to collect apples for biofuel, learn about the world from robots, and uncover mysteries related to the anime's story. 
-            <br><br>
-            Available on the Oculus App Lab. </p>
-            <ul>
-              <li>Awards: FWA of the Day (12 Nov 2021)</li>
-              <li>Tech: Unity, Oculus SDK</li>
-              <li>Platform: VR headsets (Oculus Quest and Oculus Quest 2)</li>
-              <li>Studio: Monks</li>
-            </ul>
-            <p>
-              <a class="btn small" href="https://thefwa.com/cases/eden-unearthed-vr-game" target="_blank" rel="noopener">FWA case</a>
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <div class="WORK-block">
-        <div class="content-column">
-          <div class="text-title"><h2>Gallery</h2></div>
-          <div class="work-grid">
-            <article class="card">
-              <a href="../img/projects/Eden_Unearthed.jpg" target="_blank" rel="noopener noreferrer">
-                <img src="../img/projects/Eden_Unearthed.jpg" alt="Eden Unearthed screenshot">
-              </a>
-            </article>
-            <article class="card">
-              <a href="../img/projects/eden/eden_1.png" target="_blank" rel="noopener noreferrer">
-                <img src="../img/projects/eden/eden_1.png" alt="Eden Unearthed screenshot">
-              </a>
-            </article>
-            <article class="card">
-              <a href="../img/projects/eden/eden_2.png" target="_blank" rel="noopener noreferrer">
-                <img src="../img/projects/eden/eden_2.png" alt="Eden Unearthed screenshot">
-              </a>
-            </article>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="content-column">
-        <p><a href="../projects.html" class="btn secondary">← Back to Projects</a></p>
-      </div>
-
-    </main>
-  </div>
-
-  <div class="footer-section">
-    <footer class="footer" role="contentinfo">
-      <div class="content-column">
-        <img id="heart" src="../img/heart.png" alt="Pixel heart">
-        <p>Thanks for visiting my page!</p>
-        <p>Contact me via <a href="https://www.linkedin.com/in/delilah" target="_blank" rel="noopener">LinkedIn</a> or <a href="../index.html#contact-title">email</a>.</p>
-      </div>
-    </footer>
-  </div>
-
-  <div class="footer-credits">
-    <div class="content-column">
-      <p>Amazing illustrations by <a href="https://www.instagram.com/patrick_macchi" target="_blank" rel="noopener">Patrick Macchi</a><br> Social Icons by <a href="https://icons8.com/" target="_blank" rel="noopener">Icons8</a></p>
+      </section>
     </div>
-  </div>
 
+    <div class="page">
+      <nav class="pn-nav" aria-label="More projects"></nav>
+    </div>
+  </main>
+
+  <div data-contact-strip class="page"></div>
+  <footer class="footer" data-footer data-base="../"></footer>
+
+  <script src="../js/project-nav.js"></script>
+  <script src="../js/site-partials.js"></script>
+  <script src="../js/lightbox.js"></script>
+  <script src="../gsap.min.js"></script>
   <script>
-    var currentTheme = localStorage.getItem('theme') || 'light';
-    document.documentElement.setAttribute('data-theme', currentTheme);
-    document.getElementById('stylesheet').href = '../' + currentTheme + '.css';
-    var isDarkThemeActive = currentTheme === 'dark';
-    var themeSwitch = document.getElementById('theme-switch');
-    themeSwitch.checked = isDarkThemeActive;
-    themeSwitch.addEventListener('change', function (event) {
-      if (event.target.checked) {
-        document.documentElement.setAttribute('data-theme', 'dark');
-        document.getElementById('stylesheet').href = '../dark.css';
-        isDarkThemeActive = true;
-        localStorage.setItem('theme', 'dark');
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        document.getElementById('stylesheet').href = '../light.css';
-        isDarkThemeActive = false;
-        localStorage.setItem('theme', 'light');
-      }
-      restartGlowingAnimation();
+    var root = document.documentElement;
+    var toggle = document.querySelector('.theme-toggle');
+    var theme = localStorage.getItem('theme') || 'light';
+    function applyTheme(next) {
+      root.setAttribute('data-theme', next);
+      toggle.setAttribute('aria-pressed', next === 'dark' ? 'true' : 'false');
+    }
+    applyTheme(theme);
+    toggle.addEventListener('click', function () {
+      theme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      localStorage.setItem('theme', theme);
+      applyTheme(theme);
+      startGlowingAnimation();
     });
 
-    // Heart pulse
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
     const heart = document.getElementById('heart');
-    const pulseHeartTL = gsap.timeline({ repeat: -1, yoyo: true, repeatDelay: 3 });
+    const pulseHeartTL = gsap.timeline({ repeat: -1, yoyo: true, repeatDelay: 3, paused: true });
     pulseHeartTL.to(heart, 0.3, { scale: 1.2, ease: Power1.easeInOut })
       .to(heart, 0.3, { scale: 1, ease: Power1.easeInOut })
       .to(heart, 0.3, { scale: 1.2, ease: Power1.easeInOut })
       .to(heart, 0.3, { scale: 1, ease: Power1.easeInOut });
+    if (!prefersReduced) { pulseHeartTL.play(); }
 
-    // Dark-mode glow
     const glowing = document.getElementById('glowing');
     let glowingTL;
+    function isDark() { return root.getAttribute('data-theme') === 'dark'; }
     function startGlowingAnimation() {
-      if (isDarkThemeActive) {
+      if (prefersReduced) { return; }
+      if (isDark()) {
         if (!glowingTL) {
           glowingTL = gsap.timeline();
           glowingTL.set('#glowing', { opacity: 0 });
@@ -185,10 +143,12 @@
         gsap.set('#glowing', { opacity: 0 });
       }
     }
-    startGlowingAnimation();
     function restartGlowingAnimation() { startGlowingAnimation(); setTimeout(restartGlowingAnimation, 5000); }
-    restartGlowingAnimation();
+    if (!prefersReduced) { restartGlowingAnimation(); }
   </script>
-  <script src="../js/video-player.js"></script>
+  <script src="../js/motion-control.js"></script>
+  <script src="../js/bat.js"></script>
+  <script src="../js/fireflies.js"></script>
+  <script src="../js/cats.js"></script>
 </body>
 </html>

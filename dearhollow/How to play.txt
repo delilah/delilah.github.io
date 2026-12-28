@@ -1,0 +1,12 @@
+DEAR HOLLOW - test build
+
+1. Unzip this folder.
+2. Double-click "Dear Hollow.html". It opens in your browser; no install and no internet needed.
+   Chrome works best. Use a computer, or a phone held sideways.
+3. Click or tap to walk. Click things to look at them. Walk off the right edge to go on.
+
+Your progress is saved each time you find a piece of the letter.
+Close the game and open the same file again to carry on from there.
+Once the letter is whole you can start over.
+
+Press D to show the debug line (frame rate, scene) if something looks wrong.

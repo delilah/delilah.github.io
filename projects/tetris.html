@@ -1,184 +1,132 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
-  <title>Tetris Twist — Project</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Fresh twist on a classic IP; multiple cities progression and Marathon mode.">
-  <link id="stylesheet" rel="stylesheet" type="text/css" href="../light.css">
-  <link rel="stylesheet" type="text/css" href="../theme-switch.css">
-  <script src="../gsap.min.js"></script>
-  <script src="../js/data.js"></script>
+  <meta name="description" content="The first Tetris ever built in HTML5. Core developer of the original game.">
+  <title>Tetris® Twist - Delilah Pavoni</title>
+  <link rel="icon" type="image/png" href="../img/header.png">
+  <link rel="stylesheet" href="../redesign.css">
 </head>
 <body>
+  <a class="skip-link" href="#top">Skip to content</a>
+  <header class="topbar">
+    <div class="page topbar-inner">
+      <a class="identity" href="../index.html" aria-label="Home">
+        <span class="logo-wrap">
+          <img id="logo-portrait" src="../img/header.png" width="150" height="150" alt="">
+          <img id="glowing" class="glow-eyes" src="../img/glow.png" alt="" aria-hidden="true">
+        </span>
+        <span>Delilah Pavoni</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="../projects.html">Work</a>
+        <a href="../projects.html#play">Play</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch colour theme" aria-pressed="false"><span class="theme-knob" aria-hidden="true"></span></button>
+      </nav>
+    </div>
+  </header>
 
-    <div class="frame">
-      <header class="header" role="banner">
-        <div class="logo-container">
-          <img id="glowing" src="../img/glow.png" class="glowing" alt="spooky glow decorative" aria-hidden="true">
-          <a href="../index.html" class="logo-link" aria-label="Home">
-            <img src="../img/header.png" alt="Pixel portrait of Delilah">
-          </a>
+  <main id="top" tabindex="-1">
+    <div class="page">
+      <section class="section-body detail-hero" aria-labelledby="project-title">
+        <p class="back-link"><a href="../projects.html">&larr; Back to the full portfolio</a></p>
+        <h1 id="project-title">Tetris® Twist</h1>
+        <p class="detail-lede">The first Tetris® ever built in HTML5: city progression, new mechanics and Marathon mode.</p>
+
+        <dl class="spec-strip">
+          <div class="spec-row"><dt>Role</dt><dd>Core developer of the original game</dd></div>
+          <div class="spec-row"><dt>Tech</dt><dd>HTML5, JS, Phaser, Game development framework</dd></div>
+          <div class="spec-row"><dt>Platform</dt><dd>Mobile/Web</dd></div>
+          <div class="spec-row"><dt>Studio</dt><dd>CoolGames</dd></div>
+        </dl>
+
+
+        <div class="detail-media">
+          <video controls preload="metadata" poster="../img/projects/tetris/Tetris_Twist-static.webp">
+            <source src="../img/projects/tetris/tetris_v.mp4" type="video/mp4">
+          </video>
         </div>
-        <div aria-label="Site owner name">Delilah Pavoni</div>
-        <label class="switch" aria-label="Toggle dark mode">
-          <input type="checkbox" id="theme-switch" aria-checked="false" role="switch">
-          <span class="slider round"></span>
-        </label>
-      </header>
+      </section>
+    </div>
 
-      <main>
-        <section class="HERO-block" aria-labelledby="hero-title">
-          <h1 id="hero-title">Game/XR/Unity Developer | Creative Technologist | Interactive Installations | Designing and Crafting Playful Experiences</h1>
+    <div class="stripe">
+      <div class="page">
+        <section class="section-body" aria-labelledby="desc-title">
+          <div class="section-head"><h2 id="desc-title">About the project</h2></div>
+          <div class="prose">
+<p>I was a core gameplay developer on the original game, part of a small team from the start. I rebuilt the game's core loop, the part that runs every move from a piece appearing to lines clearing. I also built the win and lose rules, the swipe controls for touch screens and the world map, and I matched piece locking to the official Tetris rules.</p>
+            <p>Levels needed to combine several mechanics at once. <strong class="key-call"><span class="key-call-label">Key call:</span> I designed the loop so each mechanic takes its turn at every step of a move and can hold the game until its animation finishes. New mechanics could be added without touching the core, and the same loop stayed at the heart of the game after release.</strong></p>
+            <p>Tetris Twist was the first Tetris® ever built in HTML5, released in 2016 with Yahoo! Japan as launch partner and distributed globally across major game portals including Miniclip and Spil Games. It is listed in the official Tetris history on tetris.com, and it was maintained and expanded as a live game for years after release.</p>
+            <p>The game offers 100 levels across world cities, three new mechanics invented for it (Gravity mode, Hourglass mode and Score Cells), tap-to-place smart touch controls, and the classic Marathon mode.</p>
+          </div>
+          <div class="detail-actions">
+              <a class="btn secondary" href="https://tetris.com/news/the-history-of-tetris" target="_blank" rel="noopener">In the official Tetris history</a>
+            <a class="btn secondary" href="https://www.youtube.com/watch?v=bONVUFNQ4w4" target="_blank" rel="noopener">Walkthrough (by YouTube user GoGy Games)</a>
+          </div>
+
         </section>
-
-        <div class="content-column">
-          <p><a href="../projects.html" class="btn secondary">← Back to Projects</a></p>
-        </div>
-      </main>
-    </div>
-  </div>
-
-  <div class="bg-section">
-    <div class="frame">
-      <div class="INTRO-block">
-        <div class="content-column">
-          <h1>Tetris® Twist</h1>
-          <p class="hero-sub">Fresh twist on a classic IP; multiple cities progression and Marathon mode.</p>
-        </div>
       </div>
     </div>
-  </div>
-
-  <div class="frame">
-    <main>
-      <div class="WORK-block">
-        <div class="content-column">
-          <div class="text-title"><h2>Video</h2></div>
-          <div class="text-container">
-            <div class="video-container">
-              <video class="hero-video" preload="metadata" poster="../img/projects/Tetris_Twist.gif" loop muted>
-                <source src="../img/projects/tetris/tetris_v.mp4" type="video/mp4">
-              </video>
-              <div class="play-button-overlay">
-                <svg viewBox="0 0 24 24" width="72" height="72">
-                  <path d="M8 5v14l11-7z" fill="white" fill-opacity="0.9"/>
-                </svg>
-              </div>
-            </div>
-          </div>
+    <div class="page">
+      <section class="section-body" aria-labelledby="gallery-title">
+        <div class="section-head"><h2 id="gallery-title">Gallery</h2></div>
+        <div class="gallery-grid">
+          <a href="../img/projects/tetris/Tetris_Twist.webp" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/tetris/Tetris_Twist-static.webp" data-anim="../img/projects/tetris/Tetris_Twist.webp" alt="Gameplay in motion: falling pieces, a hold slot and a line-clear target for each level"></a>
+          <a href="../img/projects/tetris/tetris_1.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/tetris/tetris_1.png" alt="The title screen: a world of floating landmark islands, from Big Ben to the Statue of Liberty"></a>
+          <a href="../img/projects/tetris/tetris_2.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/tetris/tetris_2.png" alt="Level 36: the stack climbs high, line clears 6/20"></a>
+          <a href="../img/projects/tetris/tetris_3.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/tetris/tetris_3.png" alt="Gameplay at level 64: line clears 0/21"></a>
+          <a href="../img/projects/tetris/tetris_4.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/tetris/tetris_4.png" alt="The level map: a hundred levels along the path, each with its own scene and target"></a>
         </div>
-      </div>
-
-      <div class="WORK-block">
-        <div class="content-column">
-          <div class="text-title"><h2>Description</h2></div>
-          <div class="text-container">
-            <p>A fresh take on the classic Tetris gameplay featuring multiple city environments and progression mechanics. Includes Marathon mode for extended play sessions.</p>
-            <ul>
-              <li>Tech: HTML5, JS, Phaser, Game development framework</li>
-              <li>Platform: Mobile/Web</li>
-              <li>Studio: CoolGames</li>
-            </ul>
-            <p>
-              <a class="btn small" href="https://tetris.com/news/the-history-of-tetris" target="_blank" rel="noopener">Official Website</a>
-              <a class="btn small" href="https://www.youtube.com/watch?v=bONVUFNQ4w4" target="_blank" rel="noopener">Walkthrough (by YouTube user GoGy Games)</a>
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <div class="WORK-block">
-        <div class="content-column">
-          <div class="text-title"><h2>Gallery</h2></div>
-          <div class="work-grid">
-            <article class="card">
-              <a href="../img/projects/Tetris_Twist.gif" target="_blank" rel="noopener noreferrer">
-                <img src="../img/projects/Tetris_Twist.gif" alt="Tetris Twist gameplay">
-              </a>
-            </article>
-            <article class="card">
-              <a href="../img/projects/tetris/tetris_1.png" target="_blank" rel="noopener noreferrer">
-                <img src="../img/projects/tetris/tetris_1.png" alt="Tetris Twist gameplay">
-              </a>
-            </article>
-            <article class="card">
-              <a href="../img/projects/tetris/tetris_2.png" target="_blank" rel="noopener noreferrer">
-                <img src="../img/projects/tetris/tetris_2.png" alt="Tetris Twist gameplay">
-              </a>
-            </article>
-            <article class="card">
-              <a href="../img/projects/tetris/tetris_3.png" target="_blank" rel="noopener noreferrer">
-                <img src="../img/projects/tetris/tetris_3.png" alt="Tetris Twist gameplay">
-              </a>
-            </article>
-            <article class="card">
-              <a href="../img/projects/tetris/tetris_4.png" target="_blank" rel="noopener noreferrer">
-                <img src="../img/projects/tetris/tetris_4.png" alt="Tetris Twist gameplay">
-              </a>
-            </article>
-          </div>
-        </div>
-      </div>
-
-      <div class="content-column">
-        <p><a href="../projects.html" class="btn secondary">← Back to Projects</a></p>
-      </div>
-      
-    </main>
-  </div>
-
-  <div class="footer-section">
-    <footer class="footer" role="contentinfo">
-      <div class="content-column">
-        <img id="heart" src="../img/heart.png" alt="Pixel heart">
-        <p>Thanks for visiting my page!</p>
-        <p>Contact me via <a href="https://www.linkedin.com/in/delilah" target="_blank" rel="noopener">LinkedIn</a> or <a href="../index.html#contact-title">email</a>.</p>
-      </div>
-    </footer>
-  </div>
-
-  <div class="footer-credits">
-    <div class="content-column">
-      <p>Amazing illustrations by <a href="https://www.instagram.com/patrick_macchi" target="_blank" rel="noopener">Patrick Macchi</a><br> Social Icons by <a href="https://icons8.com/" target="_blank" rel="noopener">Icons8</a></p>
+      </section>
     </div>
-  </div>
 
+    <div class="page">
+      <nav class="pn-nav" aria-label="More projects"></nav>
+    </div>
+  </main>
+
+  <div data-contact-strip class="page"></div>
+  <footer class="footer" data-footer data-base="../"></footer>
+
+  <script src="../js/project-nav.js"></script>
+  <script src="../js/site-partials.js"></script>
+  <script src="../js/lightbox.js"></script>
+  <script src="../gsap.min.js"></script>
   <script>
-    var currentTheme = localStorage.getItem('theme') || 'light';
-    document.documentElement.setAttribute('data-theme', currentTheme);
-    document.getElementById('stylesheet').href = '../' + currentTheme + '.css';
-    var isDarkThemeActive = currentTheme === 'dark';
-    var themeSwitch = document.getElementById('theme-switch');
-    themeSwitch.checked = isDarkThemeActive;
-    themeSwitch.addEventListener('change', function (event) {
-      if (event.target.checked) {
-        document.documentElement.setAttribute('data-theme', 'dark');
-        document.getElementById('stylesheet').href = '../dark.css';
-        isDarkThemeActive = true;
-        localStorage.setItem('theme', 'dark');
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        document.getElementById('stylesheet').href = '../light.css';
-        isDarkThemeActive = false;
-        localStorage.setItem('theme', 'light');
-      }
-      restartGlowingAnimation();
+    var root = document.documentElement;
+    var toggle = document.querySelector('.theme-toggle');
+    var theme = localStorage.getItem('theme') || 'light';
+    function applyTheme(next) {
+      root.setAttribute('data-theme', next);
+      toggle.setAttribute('aria-pressed', next === 'dark' ? 'true' : 'false');
+    }
+    applyTheme(theme);
+    toggle.addEventListener('click', function () {
+      theme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      localStorage.setItem('theme', theme);
+      applyTheme(theme);
+      startGlowingAnimation();
     });
 
-    // Heart pulse
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
     const heart = document.getElementById('heart');
-    const pulseHeartTL = gsap.timeline({ repeat: -1, yoyo: true, repeatDelay: 3 });
+    const pulseHeartTL = gsap.timeline({ repeat: -1, yoyo: true, repeatDelay: 3, paused: true });
     pulseHeartTL.to(heart, 0.3, { scale: 1.2, ease: Power1.easeInOut })
       .to(heart, 0.3, { scale: 1, ease: Power1.easeInOut })
       .to(heart, 0.3, { scale: 1.2, ease: Power1.easeInOut })
       .to(heart, 0.3, { scale: 1, ease: Power1.easeInOut });
+    if (!prefersReduced) { pulseHeartTL.play(); }
 
-    // Dark-mode glow
     const glowing = document.getElementById('glowing');
     let glowingTL;
+    function isDark() { return root.getAttribute('data-theme') === 'dark'; }
     function startGlowingAnimation() {
-      if (isDarkThemeActive) {
+      if (prefersReduced) { return; }
+      if (isDark()) {
         if (!glowingTL) {
           glowingTL = gsap.timeline();
           glowingTL.set('#glowing', { opacity: 0 });
@@ -193,10 +141,12 @@
         gsap.set('#glowing', { opacity: 0 });
       }
     }
-    startGlowingAnimation();
     function restartGlowingAnimation() { startGlowingAnimation(); setTimeout(restartGlowingAnimation, 5000); }
-    restartGlowingAnimation();
+    if (!prefersReduced) { restartGlowingAnimation(); }
   </script>
-  <script src="../js/video-player.js"></script>
+  <script src="../js/motion-control.js"></script>
+  <script src="../js/bat.js"></script>
+  <script src="../js/fireflies.js"></script>
+  <script src="../js/cats.js"></script>
 </body>
 </html>

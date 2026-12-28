@@ -1,331 +1,372 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
-  <title>Projects - Delilah Pavoni</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Selected projects: XR, installations, experiential and games. Case studies and awards.">
-  <style>
-    .switch{position:relative;display:inline-block;width:60px;height:34px;z-index:9999}
-    .switch input{opacity:0;width:0;height:0}
-    .slider{position:absolute;cursor:pointer;top:0;left:0;right:0;bottom:0;background:#ccc;transition:.4s}
-    .slider:before{position:absolute;content:"";height:26px;width:26px;left:4px;bottom:4px;background:#fff;transition:.4s}
-    [data-theme="dark"] .slider{background:#383838}
-    input:checked+.slider:before{transform:translateX(26px)}
-    .slider.round{border-radius:34px}
-    .slider.round:before{border-radius:50%}
-  </style>
-  <script src="gsap.min.js"></script>
-  <link id="stylesheet" rel="stylesheet" type="text/css" href="light.css">
+  <meta name="description" content="Selected games, VR, AR and interactive installations by Delilah Pavoni: LEGO, Netflix, Tetris, AWS and personal experiments.">
+  <title>Work - Delilah Pavoni</title>
+  <link rel="icon" type="image/png" href="img/header.png">
+  <link rel="stylesheet" href="redesign.css">
 </head>
 <body>
-  <div class="frame">
-    <header class="header" role="banner">
-      <div class="logo-container">
-        <img id="glowing" src="img/glow.png" class="glowing" alt="spooky glow decorative" aria-hidden="true">
-        <a href="index.html" class="logo-link" aria-label="Home">
-          <img src="img/header.png" alt="Pixel portrait of Delilah">
-        </a>
-      </div>
-      <div aria-label="Site owner name">Delilah Pavoni</div>
-      <label class="switch" aria-label="Toggle dark mode">
-        <input type="checkbox" id="theme-switch" aria-checked="false" role="switch">
-        <span class="slider round"></span>
-      </label>
-    </header>
+  <a class="skip-link" href="#top">Skip to content</a>
+  <header class="topbar">
+    <div class="page topbar-inner">
+      <a class="identity" href="index.html" aria-label="Home">
+        <span class="logo-wrap">
+          <img id="logo-portrait" src="img/header.png" width="150" height="150" alt="">
+          <img id="glowing" class="glow-eyes" src="img/glow.png" alt="" aria-hidden="true">
+        </span>
+        <span>Delilah Pavoni</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#play">Play</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch colour theme" aria-pressed="false"><span class="theme-knob" aria-hidden="true"></span></button>
+      </nav>
+    </div>
+  </header>
 
-    <main>
-      <section class="HERO-block" aria-labelledby="hero-title">
-        <h3 id="hero-title">Game/XR/Unity Developer | Creative Technologist | Interactive Installations | Designing and Crafting Playful Experiences</h3>
-
-        <div class="cta-row">
-          <a class="btn primary" href="index.html">Start Page</a>
-          <!-- <a class="btn primary" href="projects.html">Watch 3 minutes reel</a> -->
-          <a class="btn secondary" href="index.html#contact-title">Get in touch</a>
-          <a class="btn secondary" href="https://www.linkedin.com/in/delilah" target="_blank" rel="noopener">LinkedIn</a>
+    <main id="top" tabindex="-1">
+    <h1 class="visually-hidden">Portfolio: games, VR and interactive work by Delilah Pavoni</h1>
+    <!-- ============ REEL HEADER ============ -->
+    <div class="page">
+      <section class="reel-hero" aria-label="Showreel">
+        <div class="reel-frame">
+          <video src="img/reel_header.mp4" poster="img/reel_poster.jpg" muted loop playsinline controls preload="metadata" aria-label="Showreel: highlights of Delilah's work"></video>
         </div>
-
+        <div class="proof-strip">
+          <div class="proof-col">
+            <p class="proof-title">Games and mobile apps</p>
+            <p>Shipped titles and apps across mobile and web, including live-operated games.</p>
+          </div>
+          <div class="proof-col">
+            <p class="proof-title">Awards and recognition</p>
+            <p>Award-winning work across games, VR, mobile and installations. Multiple projects recognized as FWA of the Day.</p>
+          </div>
+          <div class="proof-col">
+            <p class="proof-title">VR and installations</p>
+            <p>Work across Quest VR, physical installations and interactive spaces.</p>
+          </div>
+          <div class="proof-col">
+            <p class="proof-title">Prototype to product</p>
+            <p>R&amp;D, hands-on builds, tools, testing and iteration with multidisciplinary teams.</p>
+          </div>
+        </div>
       </section>
-    </main>
-  </div>
+    </div>
 
-  <div class="bg-section">
-    <div class="frame">
-      <div class="INTRO-block">
-        <div class="content-row content-row-left">
-          <div class="text-container">
-            <b>SHOW TIME!</b><br>
-            <br>Selected projects showcase. Many projects involve whitelabel work or confidential client agreements, so this portfolio represents a subset of my experience. If you don't see a specific technology or project type, feel free to ask - I can discuss relevant skills and experience.
-            <br><br>
-            <div class="content-row-icons">
-              <a href="https://www.linkedin.com/in/delilah" target="_blank" rel="noopener"><img src="img/icons8-linkedin-30.png" alt="LinkedIn"></a>
-              <a href="https://github.com/delilah/" target="_blank" rel="noopener"><img src="img/icons8-github-30.png" alt="GitHub"></a>
+    <!-- ============ JUMP STRIP ============ -->
+    <div class="page">
+      <nav class="jump-strip jump-box" aria-label="Portfolio sections">
+        <p class="jump-eyebrow">Press start</p>
+        <div class="jump-links">
+          <a class="jump-link" href="#work"><span class="jump-cursor" aria-hidden="true">&#9654;</span> Professional work</a>
+          <a class="jump-link" href="#play"><span class="jump-cursor" aria-hidden="true">&#9654;</span> Personal projects</a>
+        </div>
+      </nav>
+    </div>
+
+    <!-- ============ PROFESSIONAL PROJECTS ============ -->
+    <div class="stripe" id="work">
+      <div class="page">
+        <section class="section-body" aria-labelledby="work-title">
+          <div class="section-top">
+            <div>
+              <div class="section-head"><h2 id="work-title">Professional work</h2></div>
+              <p class="section-sub">Games, VR, installations, mobile and playful technology, built with teams I am proud of. This is a curated selection, since much of my work is covered by NDAs: ask me about it rather than taking this as the full picture.</p>
             </div>
           </div>
-          <div class="image-container">
-            <img id="skull" src="img/skull.png" alt="" class="skull" aria-hidden="true">
-            <img src="img/intro.png" alt="Illustration" class="intro-image">
+          <div class="card-grid three">
+            <article class="card" data-card-id="lego-smart-play-system">
+              <a href="projects/lego.html" class="project-link" aria-label="LEGO® SMART Play™ System details">
+                <img loading="lazy" src="img/projects/lego_smart_play/lego_brick.jpg" alt="LEGO SMART Play brick">
+              </a>
+              <h3>LEGO® SMART Play™ System</h3>
+              <p class="card-lede">One year of play concept exploration, rapid prototyping, tooling and iterative testing for a connected physical-digital play experience, first presented at CES 2026.</p>
+              <dl class="meta-list">
+                <div class="meta-row"><dt>Focus</dt><dd>R&amp;D, rapid prototyping, interaction design.</dd></div>
+                <div class="meta-row"><dt>Scale</dt><dd>Connected physical-digital play platform.</dd></div>
+              </dl>
+              <div class="card-actions">
+                <a class="btn outline" href="projects/lego.html">Project details</a>
+                <a class="btn outline" href="https://www.lego.com/en-us/aboutus/news/2026/december/lego-smart-play-announcement" target="_blank" rel="noopener">LEGO.com article</a>
+              </div>
+            </article>
+
+            <article class="card" data-card-id="tetris-twist">
+              <a href="projects/tetris.html" class="project-link" aria-label="Tetris® Twist details">
+                <img loading="lazy" src="img/projects/tetris/Tetris_Twist-static.webp" data-anim="img/projects/tetris/Tetris_Twist.webp" alt="Tetris Twist gameplay">
+              </a>
+              <h3>Tetris® Twist</h3>
+              <p class="card-lede">The first Tetris ever built in HTML5: city progression, new mechanics and Marathon mode.</p>
+              <dl class="meta-list">
+                <div class="meta-row"><dt>Role</dt><dd>Core developer of the original game.</dd></div>
+                <div class="meta-row"><dt>Launch</dt><dd>Yahoo! Japan, then global portals.</dd></div>
+              </dl>
+              <div class="card-actions">
+                <a class="btn outline" href="projects/tetris.html">Project details</a>
+              </div>
+            </article>
+
+            <article class="card" data-card-id="ellinikon-experience-centre">
+              <a href="projects/ellinikon.html" class="project-link" aria-label="Ellinikon Experience Centre details">
+                <img loading="lazy" src="img/projects/ellinikon/vgs_ellinikon-static.webp" data-anim="img/projects/ellinikon/vgs_ellinikon.webp" alt="Ellinikon installation">
+              </a>
+              <h3>Ellinikon Experience Centre</h3>
+              <p class="card-lede">Interactive installations for the experience centre of Europe's largest urban regeneration project.</p>
+              <dl class="meta-list">
+                <div class="meta-row"><dt>Focus</dt><dd>Unity, NFC/RFID, sensors and hardware integrations.</dd></div>
+                <div class="meta-row"><dt>Scale</dt><dd>Large-scale public installation.</dd></div>
+              </dl>
+              <div class="card-actions">
+                <a class="btn outline" href="projects/ellinikon.html">Project details</a>
+                <a class="btn outline" href="https://www.monks.com/case-studies/ellinikon-experience-centre" target="_blank" rel="noopener">Case study</a>
+              </div>
+            </article>
+
+            <article class="card" data-card-id="aws-cable-detective">
+              <a href="projects/aws.html" class="project-link" aria-label="Cable Detective - AWS re:Invent details">
+                <img loading="lazy" src="img/projects/aws/cabledetective.png" alt="Cable Detective web game">
+              </a>
+              <h3>Cable Detective - AWS re:Invent</h3>
+              <p class="card-lede">A retro point-and-click adventure for AWS re:Invent 2020. Solve the mystery, get a real hoodie in the mail.</p>
+              <dl class="meta-list">
+                <div class="meta-row"><dt>Focus</dt><dd>Haxe, web game.</dd></div>
+              </dl>
+              <div class="card-actions">
+                <a class="btn outline" href="projects/aws.html">Project details</a>
+              </div>
+            </article>
+
+            <article class="card" data-card-id="tic-tac-chew-amp-play">
+              <a href="projects/tictac.html" class="project-link" aria-label="Tic Tac Chew &amp; Play details">
+                <img loading="lazy" src="img/projects/tictac/TicTacGumSnap-static.webp" data-anim="img/projects/tictac/TicTacGumSnap.webp" alt="Tic Tac Chew and Play">
+              </a>
+              <h3>Tic Tac Chew &amp; Play</h3>
+              <p class="card-lede">The world's first chew-powered Snapchat games, powered by a custom game-engine layer. FWA of the Day.</p>
+              <dl class="meta-list">
+                <div class="meta-row"><dt>Focus</dt><dd>Lens Studio, custom game-engine layer.</dd></div>
+              </dl>
+              <div class="card-actions">
+                <a class="btn outline" href="projects/tictac.html">Project details</a>
+                <a class="btn outline" href="https://legacy.thefwa.com/cases/tic-tac-gum-chew-play" target="_blank" rel="noopener">FWA case</a>
+              </div>
+            </article>
+
+            <article class="card" data-card-id="shiseido-living-red">
+              <a href="projects/shiseido.html" class="project-link" aria-label="Shiseido: The Living Red Art Show details">
+                <img loading="lazy" src="img/projects/shiseido_ginza/shiseido_livingred.jpg" alt="Shiseido Living Red installation">
+              </a>
+              <h3>Shiseido: The Living Red Art Show</h3>
+              <p class="card-lede">Immersive retail installation for Shiseido's Ultimune launch, featuring facial recognition and a heartbeat-driven lightshow.</p>
+              <dl class="meta-list">
+                <div class="meta-row"><dt>Focus</dt><dd>Unity, face tracking and recognition, interactive displays.</dd></div>
+              </dl>
+              <div class="card-actions">
+                <a class="btn outline" href="projects/shiseido.html">Project details</a>
+              </div>
+            </article>
+
+            <article class="card" data-card-id="anne-frank-bookcase">
+              <a href="projects/annefrank.html" class="project-link" aria-label="Anne Frank House: The Bookcase for Tolerance details">
+                <img loading="lazy" src="img/projects/annefrank/annefrank.jpg" alt="Anne Frank House: The Bookcase for Tolerance AR experience">
+              </a>
+              <h3>Anne Frank House: The Bookcase for Tolerance</h3>
+              <p class="card-lede">Mobile AR experience exploring tolerance and history through interactive storytelling. 43 international awards, including two Webby Awards.</p>
+              <dl class="meta-list">
+                <div class="meta-row"><dt>Focus</dt><dd>Photogrammetry, mobile AR, interactive storytelling.</dd></div>
+              </dl>
+              <div class="card-actions">
+                <a class="btn outline" href="projects/annefrank.html">Project details</a>
+                <a class="btn outline" href="https://legacy.thefwa.com/cases/anne-frank-house-the-bookcase-for-tolerance" target="_blank" rel="noopener">FWA case</a>
+              </div>
+            </article>
+
+            <article class="card" data-card-id="meta-ar-group-effects">
+              <a href="projects/meta.html" class="project-link" aria-label="Meta: AR Group Effects details">
+                <img loading="lazy" src="img/projects/multipeer/meta_multipeer.webp" alt="Meta AR group effects">
+              </a>
+              <h3>Meta: AR Group Effects</h3>
+              <p class="card-lede">Multiplayer AR for Messenger video calls, built with Meta's own engineers before the API was even public.</p>
+              <dl class="meta-list">
+                <div class="meta-row"><dt>Focus</dt><dd>Spark AR, multiplayer mobile AR.</dd></div>
+              </dl>
+              <div class="card-actions">
+                <a class="btn outline" href="projects/meta.html">Project details</a>
+              </div>
+            </article>
+
+            <article class="card" data-card-id="netflix-eden-unearthed">
+              <a href="projects/eden.html" class="project-link" aria-label="Netflix: Eden Unearthed details">
+                <img loading="lazy" src="img/projects/eden/Eden_Unearthed.jpg" alt="Eden Unearthed">
+              </a>
+              <h3>Netflix: Eden Unearthed</h3>
+              <p class="card-lede">Free VR game based on the Netflix anime Eden. FWA of the Day.</p>
+              <dl class="meta-list">
+                <div class="meta-row"><dt>Focus</dt><dd>Unity, Oculus Quest VR.</dd></div>
+              </dl>
+              <div class="card-actions">
+                <a class="btn outline" href="projects/eden.html">Project details</a>
+                <a class="btn outline" href="https://legacy.thefwa.com/cases/eden-unearthed-vr-game" target="_blank" rel="noopener">FWA case</a>
+              </div>
+            </article>
+
+            <article class="card" data-card-id="little-brush-big-brush">
+              <a href="projects/littlebrush.html" class="project-link" aria-label="Little Brush Big Brush details">
+                <img loading="lazy" src="img/projects/lbbb/lbbb.png" alt="Little Brush Big Brush AR experience">
+              </a>
+              <h3>Little Brush Big Brush</h3>
+              <p class="card-lede">One of the first AR experiences ever built inside Facebook Messenger, turning toothbrushing into a 21-day habit game for kids. FWA of the Day.</p>
+              <dl class="meta-list">
+                <div class="meta-row"><dt>Focus</dt><dd>Spark AR, gamification, habit building, Facebook Messenger.</dd></div>
+              </dl>
+              <div class="card-actions">
+                <a class="btn outline" href="projects/littlebrush.html">Project details</a>
+              </div>
+            </article>
+
+            <article class="card" data-card-id="toyota-mobile-assistant">
+              <a href="projects/toyota.html" class="project-link" aria-label="Toyota Driver's Companion details">
+                <img loading="lazy" src="img/projects/toyota/Toyota-Driver-Companion.jpg" alt="Toyota Driver Companion app">
+              </a>
+              <h3>Toyota Driver's Companion</h3>
+              <p class="card-lede">The AI-powered owner's manual of the 2021 Toyota Sienna, built with Google Cloud.</p>
+              <dl class="meta-list">
+                <div class="meta-row"><dt>Focus</dt><dd>Mobile app, voice AI, Google Cloud.</dd></div>
+              </dl>
+              <div class="card-actions">
+                <a class="btn outline" href="projects/toyota.html">Project details</a>
+              </div>
+            </article>
           </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="frame">
-    <div class="WORK-block">
-      <div class="content-column">
-        <div class="text-title"><h2>Projects</h2></div>
-        <div class="work-grid">
-      
-
-
-
-          <article id="eden" class="card">
-            <a href="projects/eden.html" class="project-link" aria-label="Eden details">
-              <img loading="lazy" src="img/projects/Eden_Unearthed.jpg" alt="Eden Unearthed">
-            </a>
-            <h3>Netflix: Eden Unearthed (VR Game)</h3>
-            <p>Explore Netflix’s Eden universe in VR. FWA of the Day.</p>
-            <p>
-              <a class="btn small" href="projects/eden.html">Read more</a>
-            </p>
-          </article>
-
-          <article id="tictac" class="card">
-            <a href="projects/tictac.html" class="project-link" aria-label="Tic Tac details">
-              <img loading="lazy" src="img/projects/TicTacGumSnap.gif" alt="Tic Tac Gum Snapchat lens">
-            </a>
-            <h3>Tic Tac GUM: Chew & Play</h3>
-            <p>First chew‑controlled Snapchat game. FWA of the Day (22 Jun 2018).</p>
-            <p>
-              <a class="btn small" href="projects/tictac.html">Read more</a>
-            </p>
-          </article>
-
-          <article id="ellinikon" class="card">
-            <a href="projects/ellinikon.html" class="project-link" aria-label="Ellinikon details">
-              <img loading="lazy" src="img/projects/vgs_ellinikon.gif" alt="Ellinikon Experience Centre">
-            </a>
-            <h3>Experiential: Ellinikon Experience Centre</h3>
-            <p>Interactive installation software for a large-scale urban regeneration showcase.</p>
-            <p>
-              <a class="btn small" href="projects/ellinikon.html">Read more</a>
-            </p>
-          </article>
-
-
-
-          <article id="tetris" class="card">
-            <a href="projects/tetris.html" class="project-link" aria-label="Tetris details">
-              <img loading="lazy" src="img/projects/Tetris_Twist.gif" alt="Tetris Twist">
-            </a>
-            <h3>Tetris® Twist</h3>
-            <p>Fresh twist on a classic IP; multiple cities progression and Marathon mode.</p>
-            <p>
-              <a class="btn small" href="projects/tetris.html">Read more</a>
-            </p>
-          </article>
-
-
-
-          <article id="shiseido" class="card">
-            <a href="projects/shiseido.html" class="project-link" aria-label="Shiseido details">
-              <img loading="lazy" src="img/projects/shiseido_livingred.jpg" alt="Shiseido Living Red installation">
-            </a>
-            <h3>Experiential: Shiseido - The Living Red Art Show</h3>
-            <p>Pop-up experiential installation with face scanning and interactive content.</p>
-            <p>
-              <a class="btn small" href="projects/shiseido.html">Read more</a>
-            </p>
-          </article>
-
-          <article id="aws" class="card">
-            <a href="projects/aws.html" class="project-link" aria-label="AWS details">
-              <img loading="lazy" src="img/projects/cabledetective.png" alt="Cable Detective screenshot">
-            </a>
-            <h3>Cable Detective - AWS re:Invent</h3>
-            <p>Web game activation; puzzle/mystery theme. Built for event engagement.</p>
-            <p>
-              <a class="btn small" href="projects/aws.html">Read more</a>
-            </p>
-          </article>
-
-
-        </div>
+          <p class="back-top"><a href="#top">Back to the top &uarr;</a></p>
+        </section>
       </div>
     </div>
 
-  </div>
-
-  <div class="bg-section">
-    <div class="frame">
-      <div class="WORK-block">
-        <div class="content-column">
-          <div class="work-grid">
-
-          <article id="annefrank" class="card">
-            <a href="projects/annefrank.html" class="project-link" aria-label="Anne Frank details">
-              <img loading="lazy" src="img/projects/annefrank.jpg" alt="Anne Frank: BookCase for Tolerance">
-            </a>
-            <h3>Anne Frank: BookCase for Tolerance (AR)</h3>
-            <p>AR experience exploring tolerance and history through interactive storytelling. FWA of the Day.</p>
-            <p>
-              <a class="btn small" href="projects/annefrank.html">Read more</a>
-            </p>
-          </article>
-
-          <article id="littlebrush" class="card">
-            <a href="projects/littlebrush.html" class="project-link" aria-label="Little Brush details">
-              <img loading="lazy" src="img/projects/lbbb.png" alt="Little Brush Big Brush">
-            </a>
-            <h3>Little Brush Big Brush (AR)</h3>
-            <p>AR experience for Signal toothpaste brand activation. FWA of the Day.</p>
-            <p>
-              <a class="btn small" href="projects/littlebrush.html">Read more</a>
-            </p>
-          </article>
-
-          <article id="toyota" class="card">
-            <a href="projects/toyota.html" class="project-link" aria-label="Toyota details">
-              <img loading="lazy" src="img/projects/Toyota-Driver-Companion.jpg" alt="Toyota Mobile Assistant">
-            </a>
-            <h3>Toyota (Mobile Assistant)</h3>
-            <p>Mobile assistant application for Toyota brand engagement.</p>
-            <p>
-              <a class="btn small" href="projects/toyota.html">Read more</a>
-            </p>
-          </article>
-
-          <article id="o21" class="card">
-            <a href="projects/o21.html" class="project-link" aria-label="O21 details">
-              <img loading="lazy" src="img/projects/o21.gif" alt="O21 VR">
-            </a>
-            <h3>O21 (VR Game)</h3>
-            <p>Meditative VR experience focused on ambience and player-driven interaction.</p>
-            <p>
-              <a class="btn small" href="projects/o21.html">Read more</a>
-            </p>
-          </article>
-
-          <article id="meta" class="card">
-            <a href="projects/meta.html" class="project-link" aria-label="Meta details">
-              <img loading="lazy" src="img/projects/multipeer/NRP_Group_Effects_Messenger.webp" alt="Meta">
-            </a>
-            <h3>Meta: AR Group Effects (Messenger)</h3>
-            <p>AR experiences for video calls on Messenger using Spark AR Multipeer API. Interactive multiplayer effects for shared video calling experiences.</p>
-            <p>
-              <a class="btn small" href="projects/meta.html">Read more</a>
-            </p>
-          </article>
-
-          <article id="lego" class="card">
-            <a href="projects/lego.html" class="project-link" aria-label="LEGO details">
-              <img loading="lazy" src="img/projects/LEGO_Logo_CMYK.jpg" alt="LEGO® SMART Play™ System">
-            </a>
-            <h3>LEGO: LEGO® SMART Play™ System</h3>
-            <p>LEGO® SMART Play™ is a connected play experience, first presented at CES 2026</p>
-            <p>
-              <a class="btn small" href="projects/lego.html">Read more</a>
-            </p>
-          </article>
-
-
-        </div>   </div>
-
-
-
-
+    <!-- ============ PERSONAL PROJECTS ============ -->
+    <div class="stripe alt" id="play">
+      <div class="page">
+        <section class="section-body" aria-labelledby="play-title">
+          <div class="section-top">
+            <div>
+              <div class="section-head"><h2 id="play-title">Things I've made because I felt like it</h2></div>
+              <p class="section-sub">Small experiments and personal projects, built for the fun of trying new things.</p>
+            </div>
+          </div>
+          <div class="card-grid two">
+            <article class="card" data-card-id="dear-hollow">
+              <a href="projects/dearhollow.html" class="project-link" aria-label="Dear Hollow details">
+                <img loading="lazy" src="img/projects/dearhollow/gameplay-static.webp" data-anim="img/projects/dearhollow/gameplay.webp" alt="Dear Hollow gameplay">
+              </a>
+              <h3>Dear Hollow</h3>
+              <span class="card-chip">Ongoing</span>
+              <p class="card-lede">A pixel-art spooky adventure prototype with rain, fog, lightning, generated sound and a playable first chapter.</p>
+              <dl class="meta-list">
+                <div class="meta-row"><dt>Focus</dt><dd>Game design, custom lighting, procedural audio.</dd></div>
+              </dl>
+              <div class="card-actions">
+                <a class="btn outline" href="projects/dearhollow.html">Project details</a>
+                <a class="btn outline" href="dearhollow/" target="_blank" rel="noopener">Play chapter one</a>
+              </div>
+            </article>
+            <article class="card" data-card-id="kahvihetki">
+            <a href="projects/kahvihetki.html" class="project-link" aria-label="Kahvihetki details">
+                <img loading="lazy" src="img/projects/kahvihetki/kahvihetki_cover.webp" alt="Kahvihetki app">
+              </a>
+              <h3>Kahvihetki</h3>
+              <span class="card-chip">Ongoing</span>
+              <p class="card-lede">A mindfulness app built around the Finnish coffee moment: curated pastries, daily pairings, a private journal.</p>
+              <dl class="meta-list">
+                <div class="meta-row"><dt>Focus</dt><dd>React Native (Expo), app design and development.</dd></div>
+              </dl>
+              <div class="card-actions">
+                <a class="btn outline" href="projects/kahvihetki.html">Project details</a>
+                <a class="btn outline" href="kahvihetki/index.html" target="_blank" rel="noopener">Open the app</a>
+              </div>
+            </article>
+            <article class="card" data-card-id="merge-2-cats">
+            <a href="projects/mergecats.html" class="project-link" aria-label="Merge-2 cats details">
+                <img loading="lazy" src="img/projects/mergecats/cats_merge2_game_poc.webp" alt="Merge-2 cats gameplay">
+              </a>
+              <h3>Merge-2 cats (coding sample)</h3>
+              <p class="card-lede">A compact merge-2 prototype in Unity, built as a coding sample: architecture, tests and engineering practice in miniature.</p>
+              <dl class="meta-list">
+                <div class="meta-row"><dt>Focus</dt><dd>Gameplay prototype, coding sample.</dd></div>
+              </dl>
+              <div class="card-actions">
+                <a class="btn outline" href="projects/mergecats.html">Project details</a>
+                <a class="btn outline" href="https://github.com/delilah/MergeGameDemo" target="_blank" rel="noopener">GitHub repo</a>
+              </div>
+            </article>
+            <article class="card" data-card-id="o21">
+              <a href="projects/o21.html" class="project-link" aria-label="O21 details">
+                <img loading="lazy" src="img/projects/o21/o21-static.webp" data-anim="img/projects/o21/o21.webp" alt="O21 VR experience">
+              </a>
+              <h3>O21</h3>
+              <p class="card-lede">A meditative VR experience: touch the crystals, and the world around you answers in light and sound.</p>
+              <dl class="meta-list">
+                <div class="meta-row"><dt>Focus</dt><dd>VR, ambience, interaction.</dd></div>
+              </dl>
+              <div class="card-actions">
+                <a class="btn outline" href="projects/o21.html">Project details</a>
+                <a class="btn outline" href="https://delilah.itch.io/o21" target="_blank" rel="noopener">itch.io</a>
+              </div>
+            </article>
+          </div>
+          <p class="back-top"><a href="#top">Back to the top &uarr;</a></p>
+        </section>
       </div>
     </div>
-  </div>
+  </main>
 
- 
-  <div class="frame">
-    <section class="ABOUT-block" aria-labelledby="contact-title">
-      <div class="content-row content-row-right">
-        <div>
-          <img src="img/about.png" alt="About illustration">
-        </div>
-        <div class="text-container">
-          <p>
-            I love talking about new ideas, code, games, leadership, play, interaction and creative tech and am available for selected consulting opportunities.<br> 
-            <br>Got a cool project or game you're working on? I'd be excited to get a sneak peek!<br>
-              <br>
-              If you see me at an event, don't hesitate to say hello! I am friendly :)
-          </p>
-          <p>
-            Contact me via <a href="https://www.linkedin.com/in/delilah" target="_blank" rel="noopener">LinkedIn</a> or 
-            <a href="index.html#contact-title">email</a>.
-          </p>
-        </div>
-      </div>
-    </section>
-  </div>
+  <div data-contact-strip class="page"></div>
+  <footer class="footer" data-footer data-base=""></footer>
+  <script src="js/site-partials.js"></script>
 
-
-  <div class="footer-section">
-      <footer class="footer" role="contentinfo">
-        <div class="content-column">
-          <img id="heart" src="img/heart.png" alt="Pixel heart">
-          <p>Thanks for visiting my page!</p>
-        </div>
-      </footer>
-  </div>
-
-  <div class="footer-credits">
-      <div class="content-column">
-        <p>Amazing illustrations by <a href="https://www.instagram.com/patrick_macchi" target="_blank" rel="noopener">Patrick Macchi</a><br> Social Icons by <a href="https://icons8.com/" target="_blank" rel="noopener">Icons8</a></p>
-      </div>
-</div>
-
+  <script src="gsap.min.js"></script>
   <script>
-    // Email obfuscation
-    document.addEventListener('DOMContentLoaded', function() {
-      const emailLinks = document.querySelectorAll('.email-link');
-      emailLinks.forEach(link => {
-        const user = link.getAttribute('data-user');
-        const domain = link.getAttribute('data-domain');
-        link.setAttribute('href', 'mailto:' + user + '@' + domain);
-        link.textContent = user + '@' + domain;
-      });
+    // Theme boot and toggle
+    var root = document.documentElement;
+    var toggle = document.querySelector('.theme-toggle');
+    var params = new URLSearchParams(location.search);
+    var requested = params.get('theme');
+    var theme = requested || localStorage.getItem('theme') || 'light';
+    function applyTheme(next) {
+      root.setAttribute('data-theme', next);
+      toggle.setAttribute('aria-pressed', next === 'dark' ? 'true' : 'false');
+    }
+    applyTheme(theme);
+    toggle.addEventListener('click', function () {
+      theme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      localStorage.setItem('theme', theme);
+      applyTheme(theme);
     });
 
-    // Theme management
-    var currentTheme = localStorage.getItem('theme') || 'light';
-    document.documentElement.setAttribute('data-theme', currentTheme);
-    document.getElementById('stylesheet').href = currentTheme + '.css';
-    var isDarkThemeActive = currentTheme === 'dark';
-    var themeSwitch = document.getElementById('theme-switch');
-    themeSwitch.checked = isDarkThemeActive;
-    themeSwitch.addEventListener('change', function (event) {
-      if (event.target.checked) {
-        document.documentElement.setAttribute('data-theme', 'dark');
-        document.getElementById('stylesheet').href = 'dark.css';
-        isDarkThemeActive = true;
-        localStorage.setItem('theme', 'dark');
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        document.getElementById('stylesheet').href = 'light.css';
-        isDarkThemeActive = false;
-        localStorage.setItem('theme', 'light');
-      }
-      restartGlowingAnimation();
-      restartSkullAnimation();
-    });
+    // Respect reduced-motion: no pulsing, flickering or flashing
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    // Heart pulse
+    // Showreel: autoplay only when motion is welcome; controls always allow manual play
+    var reel = document.querySelector('.reel-frame video');
+    if (reel && !prefersReduced) { reel.play().catch(function () {}); }
+
+    // Heart pulse: exact timeline from the live site
     const heart = document.getElementById('heart');
-    const pulseHeartTL = gsap.timeline({ repeat: -1, yoyo: true, repeatDelay: 3 });
+    const pulseHeartTL = gsap.timeline({ repeat: -1, yoyo: true, repeatDelay: 3, paused: true });
     pulseHeartTL.to(heart, 0.3, { scale: 1.2, ease: Power1.easeInOut })
       .to(heart, 0.3, { scale: 1, ease: Power1.easeInOut })
       .to(heart, 0.3, { scale: 1.2, ease: Power1.easeInOut })
       .to(heart, 0.3, { scale: 1, ease: Power1.easeInOut });
+    if (!prefersReduced) { pulseHeartTL.play(); }
 
-    // Glowing dark effect
+    // Dark-mode red eyes over the header portrait: exact logic from the live site
     const glowing = document.getElementById('glowing');
     let glowingTL;
     function startGlowingAnimation() {
-      if (isDarkThemeActive) {
+      if (isDark()) {
         if (!glowingTL) {
           glowingTL = gsap.timeline();
           glowingTL.set('#glowing', { opacity: 0 });
@@ -340,15 +381,16 @@
         gsap.set('#glowing', { opacity: 0 });
       }
     }
-    startGlowingAnimation();
     function restartGlowingAnimation() { startGlowingAnimation(); setTimeout(restartGlowingAnimation, 5000); }
-    restartGlowingAnimation();
+    if (!prefersReduced) { restartGlowingAnimation(); }
 
-    // Skull glitch (dark only)
+    // Skull flicker: exact logic from the live site, dark mode only
     gsap.set('#skull', { opacity: 0 });
     let skullTL;
+    function isDark() { return root.getAttribute('data-theme') === 'dark'; }
     function startSkullAnimation() {
-      if (isDarkThemeActive) {
+      if (prefersReduced) { gsap.set('#skull', { opacity: 0 }); return; }
+      if (isDark()) {
         if (!skullTL) {
           skullTL = gsap.timeline({ repeat: -1 });
           skullTL.to('#skull', { opacity: 1, duration: 0.4, ease: 'bounce' })
@@ -365,8 +407,39 @@
       }
     }
     startSkullAnimation();
-    function restartSkullAnimation() { startSkullAnimation(); setTimeout(restartSkullAnimation, 5000); }
-    restartSkullAnimation();
+    toggle.addEventListener('click', function () { setTimeout(startSkullAnimation, 0); });
+
+
+    // Scrollspy: mark the nav link of the section in view
+    var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+    var sections = navLinks.map(function (a) { return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+    function setActive(id) {
+      navLinks.forEach(function (a) {
+        var on = a.getAttribute('href') === '#' + id;
+        a.classList.toggle('active', on);
+        if (on) { a.setAttribute('aria-current', 'true'); } else { a.removeAttribute('aria-current'); }
+      });
+    }
+    function updateSpy() {
+      var probe = window.scrollY + window.innerHeight * 0.35;
+      var current = null;
+      sections.forEach(function (s) {
+        if (s.offsetTop <= probe) current = s.id;
+      });
+      if (current) { setActive(current); } else { setActive(''); }
+    }
+    var spyTicking = false;
+    window.addEventListener('scroll', function () {
+      if (!spyTicking) {
+        spyTicking = true;
+        requestAnimationFrame(function () { updateSpy(); spyTicking = false; });
+      }
+    }, { passive: true });
+    updateSpy();
   </script>
+  <script src="js/motion-control.js"></script>
+  <script src="js/bat.js"></script>
+  <script src="js/fireflies.js"></script>
+  <script src="js/cats.js"></script>
 </body>
 </html>

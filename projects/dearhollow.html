@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A pixel-art spooky adventure prototype. Play the first chapter!">
+  <title>Dear Hollow - Delilah Pavoni</title>
+  <link rel="icon" type="image/png" href="../img/header.png">
+  <link rel="stylesheet" href="../redesign.css">
+</head>
+<body>
+  <a class="skip-link" href="#top">Skip to content</a>
+  <header class="topbar">
+    <div class="page topbar-inner">
+      <a class="identity" href="../index.html" aria-label="Home">
+        <span class="logo-wrap">
+          <img id="logo-portrait" src="../img/header.png" width="150" height="150" alt="">
+          <img id="glowing" class="glow-eyes" src="../img/glow.png" alt="" aria-hidden="true">
+        </span>
+        <span>Delilah Pavoni</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="../projects.html">Work</a>
+        <a href="../projects.html#play">Play</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch colour theme" aria-pressed="false"><span class="theme-knob" aria-hidden="true"></span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" tabindex="-1">
+    <div class="page">
+      <section class="section-body detail-hero" aria-labelledby="project-title">
+        <p class="back-link"><a href="../projects.html">&larr; Back to the full portfolio</a></p>
+        <h1 id="project-title">Dear Hollow</h1>
+        <p class="detail-lede">A pixel-art spooky adventure prototype with rain, fog, lightning, generated sound and a playable first chapter.</p>
+
+        <dl class="spec-strip">
+          <div class="spec-row"><dt>Role</dt><dd>Solo project, design and development.</dd></div>
+          <div class="spec-row"><dt>Focus</dt><dd>Game design, custom lighting, procedural audio.</dd></div>
+          <div class="spec-row"><dt>Tech</dt><dd>TypeScript, PixiJS, WebGL shaders, Web Audio.</dd></div>
+          <div class="spec-row"><dt>Status</dt><dd>In active development, chapter 1 playable.</dd></div>
+        </dl>
+
+        <div class="detail-media">
+          <img src="../img/projects/dearhollow/gameplay_hires-static.webp" data-anim="../img/projects/dearhollow/gameplay_hires.webp" alt="Dear Hollow gameplay: a man with a lantern leaves the house in the rain, then walks the field and the forest at night">
+        </div>
+
+      </section>
+    </div>
+
+    <div class="stripe">
+      <div class="page">
+        <section class="section-body" aria-labelledby="desc-title">
+          <div class="section-head"><h2 id="desc-title">About the project</h2></div>
+          <div class="prose">
+            <p>Dear Hollow is a pixel-art spooky adventure I am building in my spare time. An old house at the edge of the woods, a rainy night, someone standing by the fence. You take the lantern and step out into the dark. Point and click, in English and Italian, playable in the browser on desktop and phone. It is structured in short chapters rather than one long game, so each one can be released as it is finished. Chapter one is deliberately short and serves as the demo. It may well be updated in the future, as better tools are built and some areas are revisited.</p>
+            <p>The project is two exercises in one. Alongside the game I am building its editor: scenes, triggers, dialogue, items and achievements are all data, so the tooling to shape that data grows with it. The achievements are the clearest example: wax seals whose marks I can draw pixel by pixel inside the editor, save and assign to a badge, without touching the game's code. Some things can already be made entirely in the editor; the aim is everything. The game is what players see and what lets me be creative, though a lot of my interest is in the tooling behind it.</p>
+            <p>The editor grows on demand. <strong class="key-call"><span class="key-call-label">Key call:</span> My way of working is to build the main system first, then start building a scene, and every time I stumble on something missing, that is what gets built next.</strong> It keeps every tool contained, because each one exists to solve a problem the game actually had.</p>
+            <p>It is also an experiment in architecture, and in what one person can build with the tools available today. Data and runtime are strictly separated: the engine is thin, scenes are pure data, and the same files feed the game, the sandbox and the editor. Where most games carry their weight in assets, this one generates its world and its sound in code, so a whole chapter ships as a single html file small enough to email. Most of the systems stay simple on purpose, saving the effort for the parts that actually matter: seeded generation so the world is identical on every machine, a lighting shader kept compatible with the oldest WebGL, localisation as data with a check that refuses incomplete languages. Players will never notice any of those, but they are the only reason I can keep expanding a project like this on my own.</p>
+            <p>Above all, it is the game I wanted to make: the things I like, in the style I like, with all the whimsy and fun I can fit in it. Inventing a plot and then making it real, and hiding easter eggs everywhere, so that even a point and click becomes a thing of many layers. The two languages exist for two reasons: building the localisation system needed a real second language to test against, and not everyone I know speaks fluent English. Aiming for some classical, lovecraftian-style horror bits and pieces. Whether the game is ever going to be really horror is an open question: spooky, certainly. That's the vibe, and the beauty of it being developed along the tech, in small contained chapters that allow me to build small stories out of my tools and ideas.</p>
+          </div>
+          <div class="detail-actions">
+            <a class="btn primary" href="../dearhollow/" target="_blank" rel="noopener">Play chapter one</a>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    
+    <div class="page">
+      <section class="section-body" aria-labelledby="gallery-title">
+        <div class="section-head"><h2 id="gallery-title">Gallery</h2></div>
+        <div class="gallery-grid">
+          <a href="../img/projects/dearhollow/dear_hollow_house_rain.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/dearhollow/dear_hollow_house_rain.png" alt="The house on a rainy night: candle and lantern light inside, the fence and the moon outside"></a>
+          <a href="../img/projects/dearhollow/dear_hollow_candlelight.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/dearhollow/dear_hollow_candlelight.png" alt="Inside the house: candlelight, lantern light and rain at the window"></a>
+          <a href="../img/projects/dearhollow/dear_hollow_forest.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/dearhollow/dear_hollow_forest.png" alt="The forest in the rain: layered trees in the fog, lantern light, and small eyes watching from the dark"></a>
+          <a href="../img/projects/dearhollow/dear_hollow_graveyard.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/dearhollow/dear_hollow_graveyard.png" alt="The graveyard in the rain: gravestones and a mausoleum in the fog, a single candle burning"></a>
+          <a href="../img/projects/dearhollow/dear_hollow_new_diary.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/dearhollow/dear_hollow_new_diary.png" alt="A new diary at the start of the game: type your name and choose Edmund or Delilah"></a>
+          <a href="../img/projects/dearhollow/dear_hollow_editor.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/dearhollow/dear_hollow_editor.png" alt="The Dear Hollow editor: the item page for a rusty key, with its pixel picture, texts and use options"></a>
+          <a href="../img/projects/dearhollow/dear_hollow_editor_layers.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/dearhollow/dear_hollow_editor_layers.png" alt="The editor's scene workspace: sorting layers and the house's objects, with the candle and carriage folded open into their parts"></a>
+          <a href="../img/projects/dearhollow/dear_hollow_editor_seals.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/dearhollow/dear_hollow_editor_seals.png" alt="The achievement editor: drawing a seal mark pixel by pixel, previewed pressed into every wax grade"></a>
+        </div>
+      </section>
+    </div>
+
+    <div class="page">
+      <nav class="pn-nav" aria-label="More projects"></nav>
+    </div>
+  </main>
+
+  <div data-contact-strip class="page"></div>
+  <footer class="footer" data-footer data-base="../"></footer>
+
+  <script src="../js/project-nav.js"></script>
+  <script src="../js/site-partials.js"></script>
+  <script src="../js/lightbox.js"></script>
+  <script src="../gsap.min.js"></script>
+  <script>
+    var root = document.documentElement;
+    var toggle = document.querySelector('.theme-toggle');
+    var theme = localStorage.getItem('theme') || 'light';
+    function applyTheme(next) {
+      root.setAttribute('data-theme', next);
+      toggle.setAttribute('aria-pressed', next === 'dark' ? 'true' : 'false');
+    }
+    applyTheme(theme);
+    toggle.addEventListener('click', function () {
+      theme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      localStorage.setItem('theme', theme);
+      applyTheme(theme);
+      startGlowingAnimation();
+    });
+
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const heart = document.getElementById('heart');
+    const pulseHeartTL = gsap.timeline({ repeat: -1, yoyo: true, repeatDelay: 3, paused: true });
+    pulseHeartTL.to(heart, 0.3, { scale: 1.2, ease: Power1.easeInOut })
+      .to(heart, 0.3, { scale: 1, ease: Power1.easeInOut })
+      .to(heart, 0.3, { scale: 1.2, ease: Power1.easeInOut })
+      .to(heart, 0.3, { scale: 1, ease: Power1.easeInOut });
+    if (!prefersReduced) { pulseHeartTL.play(); }
+
+    const glowing = document.getElementById('glowing');
+    let glowingTL;
+    function isDark() { return root.getAttribute('data-theme') === 'dark'; }
+    function startGlowingAnimation() {
+      if (prefersReduced) { return; }
+      if (isDark()) {
+        if (!glowingTL) {
+          glowingTL = gsap.timeline();
+          glowingTL.set('#glowing', { opacity: 0 });
+          glowingTL.to('#glowing', { opacity: 1, duration: 0.5, ease: Power1.easeInOut });
+          glowingTL.to({}, { duration: 0.6, ease: Power1.easeInOut });
+          glowingTL.to('#glowing', { opacity: 0, duration: 0.4, ease: Power1.easeInOut });
+          glowingTL.to({}, { duration: 6, ease: Power1.easeInOut });
+        }
+        glowingTL.restart();
+      } else {
+        if (glowingTL) { glowingTL.kill(); glowingTL = null; }
+        gsap.set('#glowing', { opacity: 0 });
+      }
+    }
+    function restartGlowingAnimation() { startGlowingAnimation(); setTimeout(restartGlowingAnimation, 5000); }
+    if (!prefersReduced) { restartGlowingAnimation(); }
+  </script>
+  <script src="../js/motion-control.js"></script>
+  <script src="../js/bat.js"></script>
+  <script src="../js/fireflies.js"></script>
+  <script src="../js/cats.js"></script>
+</body>
+</html>

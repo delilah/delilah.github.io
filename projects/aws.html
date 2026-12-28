@@ -1,191 +1,134 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
-  <title>Cable Detective AWS re:Invent Project</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="AWS re:Invent Cable Detective web game activation.">
-  <link rel="stylesheet" type="text/css" href="../theme-switch.css">
-  <script src="../gsap.min.js"></script>
-  <script src="../js/data.js"></script>
-  <link id="stylesheet" rel="stylesheet" type="text/css" href="../light.css">
+  <meta name="description" content="Cable Detective: a retro point-and-click adventure game built for AWS re:Invent 2020, where finishing the game earned players a real limited-edition hoodie.">
+  <title>Cable Detective - AWS re:Invent - Delilah Pavoni</title>
+  <link rel="icon" type="image/png" href="../img/header.png">
+  <link rel="stylesheet" href="../redesign.css">
 </head>
 <body>
-  <div class="frame">
-    <header class="header" role="banner">
-      <div class="logo-container">
-        <img id="glowing" src="../img/glow.png" class="glowing" alt="spooky glow decorative" aria-hidden="true">
-        <a href="../index.html" class="logo-link" aria-label="Home">
-          <img src="../img/header.png" alt="Pixel portrait of Delilah">
-        </a>
-      </div>
-      <div aria-label="Site owner name">Delilah Pavoni</div>
-      <label class="switch" aria-label="Toggle dark mode">
-        <input type="checkbox" id="theme-switch" aria-checked="false" role="switch">
-        <span class="slider round"></span>
-      </label>
-    </header>
+  <a class="skip-link" href="#top">Skip to content</a>
+  <header class="topbar">
+    <div class="page topbar-inner">
+      <a class="identity" href="../index.html" aria-label="Home">
+        <span class="logo-wrap">
+          <img id="logo-portrait" src="../img/header.png" width="150" height="150" alt="">
+          <img id="glowing" class="glow-eyes" src="../img/glow.png" alt="" aria-hidden="true">
+        </span>
+        <span>Delilah Pavoni</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="../projects.html">Work</a>
+        <a href="../projects.html#play">Play</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch colour theme" aria-pressed="false"><span class="theme-knob" aria-hidden="true"></span></button>
+      </nav>
+    </div>
+  </header>
 
-    <main>
-      <section class="HERO-block" aria-labelledby="hero-title">
-        <h3 id="hero-title">Game/XR/Unity Developer | Creative Technologist | Interactive Installations | Designing and Crafting Playful Experiences</h3>
+  <main id="top" tabindex="-1">
+    <div class="page">
+      <section class="section-body detail-hero" aria-labelledby="project-title">
+        <p class="back-link"><a href="../projects.html">&larr; Back to the full portfolio</a></p>
+        <h1 id="project-title">Cable Detective - AWS re:Invent</h1>
+        <p class="detail-lede">A retro point-and-click adventure for AWS re:Invent 2020, where finishing the game earned players a real limited-edition hoodie.</p>
+
+        <dl class="spec-strip">
+          <div class="spec-row"><dt>Role</dt><dd>Developer</dd></div>
+          <div class="spec-row"><dt>Tech</dt><dd>Haxe</dd></div>
+          <div class="spec-row"><dt>Platform</dt><dd>Web</dd></div>
+          <div class="spec-row"><dt>Studio</dt><dd>Monks, for AWS</dd></div>
+        </dl>
+
+
+        <div class="detail-media">
+          <video controls preload="metadata" poster="../img/projects/aws/cabledetective.png">
+            <source src="../img/projects/aws/aws_cabledetective_vid.mp4" type="video/mp4">
+          </video>
+        </div>
       </section>
+    </div>
 
-      <div class="content-column">
-        <p><a href="../projects.html" class="btn secondary">← Back to Projects</a></p>
-      </div>
-    </main>
-  </div>
+    <div class="stripe">
+      <div class="page">
+        <section class="section-body" aria-labelledby="desc-title">
+          <div class="section-head"><h2 id="desc-title">About the project</h2></div>
+          <div class="prose">
+<p>Cable Detective dropped players into a retro pixel-art mystery: a worldwide trail of messy server cables and a detective to untangle them. Built for AWS re:Invent 2020, the conference's first fully online edition, the point-and-click adventure sent players across Paris, Tokyo, New York and Las Vegas, interviewing a cast of suspects, connecting cables and answering AWS knowledge quizzes. The name itself is a nod to Amazon Detective, AWS's own security service.</p>
+            <p> Finishing the mystery came with a physical reward: a limited-edition re:Invent hoodie mailed straight to players. The community response was genuinely warm: Japan's largest AWS consultancy blog ran a full playthrough urging readers to play with the sound on because the music deserved it, and players reported losing hours to optional conversations just to hear everything the cast had to say.</p>
+            <p>I was one of two developers on the game, with much of my work in the dialogue system behind its cast of characters and in the minigames. Looking back, this project stands out for its team as much as for the game itself: a group where ideas moved fast and everyone pushed each other to make the game better. <strong class="key-call"><span class="key-call-label">Key call:</span> I pushed back on feature creep towards the end of the project, even when the ideas were genuinely good.</strong></p>
+          </div>
+          <div class="detail-actions">
+            <a class="btn secondary" href="https://www.linkedin.com/posts/monks_cable-detective-aws-reinvent-activity-6739309139572350976-uU_L" target="_blank" rel="noopener">Monks announcement</a>
+            <a class="btn secondary" href="https://www.youtube.com/watch?v=cSw3AHT8v-g" target="_blank" rel="noopener">Full gameplay walkthrough</a>
+            <a class="btn secondary" href="https://dev.classmethod.jp/articles/lets-enjoy-cable-detective-in-reinvent2020/" target="_blank" rel="noopener">Press: DevelopersIO (Japanese)</a>
+          </div>
 
-  <div class="bg-section">
-    <div class="frame">
-      <div class="INTRO-block">
-        <div class="content-column">
-          <h1>Cable Detective - AWS re:Invent</h1>
-          <p class="hero-sub">Web game activation; puzzle/mystery theme. Built for event engagement.</p>
-        </div>
+        </section>
       </div>
     </div>
-  </div>
-
-  <div class="frame">
-    <main>
-      <div class="WORK-block">
-        <div class="content-column">
-          <div class="text-title"><h2>Video</h2></div>
-          <div class="text-container">
-            <div class="video-container">
-              <video class="hero-video" preload="metadata" poster="../img/projects/cabledetective.png" loop muted>
-                <source src="../img/projects/aws/aws_cabledetective_vid.mp4" type="video/mp4">
-              </video>
-              <div class="play-button-overlay">
-                <svg viewBox="0 0 24 24" width="72" height="72">
-                  <path d="M8 5v14l11-7z" fill="white" fill-opacity="0.9"/>
-                </svg>
-              </div>
-            </div>
-          </div>
+    <div class="page">
+      <section class="section-body" aria-labelledby="gallery-title">
+        <div class="section-head"><h2 id="gallery-title">Gallery</h2></div>
+        <div class="gallery-grid">
+          <a href="../img/projects/aws/cabledetective.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/aws/cabledetective.png" alt="Title screen: the Cable Detective logo spelled in cable inside a server room"></a>
+          <a href="../img/projects/aws/aws_cabledetective_1.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/aws/aws_cabledetective_1.png" alt="Paris café: the waiter asks an AWS security quiz question with multiple-choice answers"></a>
+          <a href="../img/projects/aws/aws_cabledetective_2.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/aws/aws_cabledetective_2.png" alt="The cable minigame: connect both ends correctly and the light turns green"></a>
+          <a href="../img/projects/aws/aws_cabledetective_3.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/aws/aws_cabledetective_3.png" alt="Tokyo after dark: hunting for an arcade ticket under the neon signs"></a>
+          <a href="../img/projects/aws/aws_cabledetective_4.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/aws/aws_cabledetective_4.png" alt="The evidence board: suspects, pins and red string - next stop, Las Vegas"></a>
+          <a href="../img/projects/aws/aws_cabledetective_5.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/aws/aws_cabledetective_5.png" alt="'Cable Detective, we meet at last' - the case takes an unexpected turn"></a>
+          <a href="../img/projects/aws/aws_cabledetective_6.png" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/aws/aws_cabledetective_6.png" alt="Case closed: fireworks over the city and a message from AWS"></a>
         </div>
-      </div>
-
-      <div class="WORK-block">
-        <div class="content-column">
-          <div class="text-title"><h2>Description</h2></div>
-          <div class="text-container">
-            <p>A web-based puzzle/mystery game created as an activation for the AWS re:Invent conference. The experience was designed to drive engagement and provide a fun, interactive challenge in occasion of AWS re:Invent.</p>
-            <ul>
-              <li>Tech: Haxe</li>
-              <li>Platform: Web</li>
-              <li>Studio: Monks</li>
-            </ul>
-            <p>
-              <a class="btn small" href="https://www.youtube.com/watch?v=cSw3AHT8v-g" target="_blank" rel="noopener">Walkthrough (by YouTube user Mim Ahmed)</a>
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <div class="WORK-block">
-        <div class="content-column">
-          <div class="text-title"><h2>Gallery</h2></div>
-          <div class="work-grid">
-            <article class="card">
-              <a href="../img/projects/cabledetective.png" target="_blank" rel="noopener noreferrer">
-                <img src="../img/projects/cabledetective.png" alt="Cable Detective screenshot">
-              </a>
-            </article>
-            <article class="card">
-              <a href="../img/projects/aws/aws_cabledetective_1.png" target="_blank" rel="noopener noreferrer">
-                <img src="../img/projects/aws/aws_cabledetective_1.png" alt="Cable Detective screenshot">
-              </a>
-            </article>
-            <article class="card">
-              <a href="../img/projects/aws/aws_cabledetective_2.png" target="_blank" rel="noopener noreferrer">
-                <img src="../img/projects/aws/aws_cabledetective_2.png" alt="Cable Detective screenshot">
-              </a>
-            </article>
-            <article class="card">
-              <a href="../img/projects/aws/aws_cabledetective_3.png" target="_blank" rel="noopener noreferrer">
-                <img src="../img/projects/aws/aws_cabledetective_3.png" alt="Cable Detective screenshot">
-              </a>
-            </article>
-            <article class="card">
-              <a href="../img/projects/aws/aws_cabledetective_4.png" target="_blank" rel="noopener noreferrer">
-                <img src="../img/projects/aws/aws_cabledetective_4.png" alt="Cable Detective screenshot">
-              </a>
-            </article>
-            <article class="card">
-              <a href="../img/projects/aws/aws_cabledetective_5.png" target="_blank" rel="noopener noreferrer">
-                <img src="../img/projects/aws/aws_cabledetective_5.png" alt="Cable Detective screenshot">
-              </a>
-            </article>
-            <article class="card">
-              <a href="../img/projects/aws/aws_cabledetective_6.png" target="_blank" rel="noopener noreferrer">
-                <img src="../img/projects/aws/aws_cabledetective_6.png" alt="Cable Detective screenshot">
-              </a>
-            </article>
-          </div>
-        </div>
-      </div>
-
-      <div class="content-column">
-        <p><a href="../projects.html" class="btn secondary">← Back to Projects</a></p>
-      </div>
-      
-    </main>
-  </div>
-
-  <div class="footer-section">
-    <footer class="footer" role="contentinfo">
-      <div class="content-column">
-        <img id="heart" src="../img/heart.png" alt="Pixel heart">
-        <p>Thanks for visiting my page!</p>
-        <p>Contact me via <a href="https://www.linkedin.com/in/delilah" target="_blank" rel="noopener">LinkedIn</a> or <a href="../index.html#contact-title">email</a>.</p>
-      </div>
-    </footer>
-  </div>
-
-  <div class="footer-credits">
-    <div class="content-column">
-      <p>Amazing illustrations by <a href="https://www.instagram.com/patrick_macchi" target="_blank" rel="noopener">Patrick Macchi</a><br> Social Icons by <a href="https://icons8.com/" target="_blank" rel="noopener">Icons8</a></p>
+      </section>
     </div>
-  </div>
 
+    <div class="page">
+      <nav class="pn-nav" aria-label="More projects"></nav>
+    </div>
+  </main>
+
+  <div data-contact-strip class="page"></div>
+  <footer class="footer" data-footer data-base="../"></footer>
+
+  <script src="../js/project-nav.js"></script>
+  <script src="../js/site-partials.js"></script>
+  <script src="../js/lightbox.js"></script>
+  <script src="../gsap.min.js"></script>
   <script>
-    var currentTheme = localStorage.getItem('theme') || 'light';
-    document.documentElement.setAttribute('data-theme', currentTheme);
-    document.getElementById('stylesheet').href = '../' + currentTheme + '.css';
-    var isDarkThemeActive = currentTheme === 'dark';
-    var themeSwitch = document.getElementById('theme-switch');
-    themeSwitch.checked = isDarkThemeActive;
-    themeSwitch.addEventListener('change', function (event) {
-      if (event.target.checked) {
-        document.documentElement.setAttribute('data-theme', 'dark');
-        document.getElementById('stylesheet').href = '../dark.css';
-        isDarkThemeActive = true;
-        localStorage.setItem('theme', 'dark');
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        document.getElementById('stylesheet').href = '../light.css';
-        isDarkThemeActive = false;
-        localStorage.setItem('theme', 'light');
-      }
-      restartGlowingAnimation();
+    var root = document.documentElement;
+    var toggle = document.querySelector('.theme-toggle');
+    var theme = localStorage.getItem('theme') || 'light';
+    function applyTheme(next) {
+      root.setAttribute('data-theme', next);
+      toggle.setAttribute('aria-pressed', next === 'dark' ? 'true' : 'false');
+    }
+    applyTheme(theme);
+    toggle.addEventListener('click', function () {
+      theme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      localStorage.setItem('theme', theme);
+      applyTheme(theme);
+      startGlowingAnimation();
     });
 
-    // Heart pulse
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
     const heart = document.getElementById('heart');
-    const pulseHeartTL = gsap.timeline({ repeat: -1, yoyo: true, repeatDelay: 3 });
+    const pulseHeartTL = gsap.timeline({ repeat: -1, yoyo: true, repeatDelay: 3, paused: true });
     pulseHeartTL.to(heart, 0.3, { scale: 1.2, ease: Power1.easeInOut })
       .to(heart, 0.3, { scale: 1, ease: Power1.easeInOut })
       .to(heart, 0.3, { scale: 1.2, ease: Power1.easeInOut })
       .to(heart, 0.3, { scale: 1, ease: Power1.easeInOut });
+    if (!prefersReduced) { pulseHeartTL.play(); }
 
-    // Dark-mode glow
     const glowing = document.getElementById('glowing');
     let glowingTL;
+    function isDark() { return root.getAttribute('data-theme') === 'dark'; }
     function startGlowingAnimation() {
-      if (isDarkThemeActive) {
+      if (prefersReduced) { return; }
+      if (isDark()) {
         if (!glowingTL) {
           glowingTL = gsap.timeline();
           glowingTL.set('#glowing', { opacity: 0 });
@@ -200,10 +143,12 @@
         gsap.set('#glowing', { opacity: 0 });
       }
     }
-    startGlowingAnimation();
     function restartGlowingAnimation() { startGlowingAnimation(); setTimeout(restartGlowingAnimation, 5000); }
-    restartGlowingAnimation();
+    if (!prefersReduced) { restartGlowingAnimation(); }
   </script>
-  <script src="../js/video-player.js"></script>
+  <script src="../js/motion-control.js"></script>
+  <script src="../js/bat.js"></script>
+  <script src="../js/fireflies.js"></script>
+  <script src="../js/cats.js"></script>
 </body>
 </html>

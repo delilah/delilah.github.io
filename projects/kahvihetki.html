@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A mindfulness app built around the Finnish coffee moment: traditional pastries, daily pairings and a private journal.">
+  <title>Kahvihetki - Delilah Pavoni</title>
+  <link rel="icon" type="image/png" href="../img/header.png">
+  <link rel="stylesheet" href="../redesign.css">
+</head>
+<body>
+  <a class="skip-link" href="#top">Skip to content</a>
+  <header class="topbar">
+    <div class="page topbar-inner">
+      <a class="identity" href="../index.html" aria-label="Home">
+        <span class="logo-wrap">
+          <img id="logo-portrait" src="../img/header.png" width="150" height="150" alt="">
+          <img id="glowing" class="glow-eyes" src="../img/glow.png" alt="" aria-hidden="true">
+        </span>
+        <span>Delilah Pavoni</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="../projects.html">Work</a>
+        <a href="../projects.html#play">Play</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch colour theme" aria-pressed="false"><span class="theme-knob" aria-hidden="true"></span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" tabindex="-1">
+    <div class="page">
+      <section class="section-body detail-hero" aria-labelledby="project-title">
+        <p class="back-link"><a href="../projects.html">&larr; Back to the full portfolio</a></p>
+        <h1 id="project-title">Kahvihetki</h1>
+        <p class="detail-lede">A mindfulness app built around the Finnish coffee moment: traditional pastries, daily pairings and a private journal.</p>
+
+        <dl class="spec-strip">
+          <div class="spec-row"><dt>Role</dt><dd>Solo project: concept, UX, design, development, content</dd></div>
+          <div class="spec-row"><dt>Tech</dt><dd>React Native (Expo), web</dd></div>
+          <div class="spec-row"><dt>Platform</dt><dd>Mobile and web</dd></div>
+          <div class="spec-row"><dt>Status</dt><dd>Live, in active development</dd></div>
+        </dl>
+        <div class="detail-media">
+          <img src="../img/projects/kahvihetki/kahvihetki_cover.webp" alt="Illustration of a coffee cup and a jam-filled pastry on a plate">
+        </div>
+      </section>
+    </div>
+
+    <div class="stripe">
+      <div class="page">
+        <section class="section-body" aria-labelledby="desc-title">
+          <div class="section-head"><h2 id="desc-title">About the project</h2></div>
+          <div class="prose">
+            <p>Kahvihetki means a coffee moment in Finnish: a small pause in the day. I fell in love with Finnish pastries years ago and tried at least one new one on every visit. Friends and family liked the recommendations but could never remember the names, so I built the app I wished existed.</p>
+            <p>The app curates traditional Finnish pastries, sweet and savoury, and suggests one for each part of the day with a chosen drink pairing. Each suggestion can become a small reflective pause, with space to record mood and thoughts in a private journal. A seasonal weighting system means that, for example, Christmas pastries appear more often in December, as they should. Traditional Finnish festivities and their pastries follow the same logic.</p>
+            <p><strong class="key-call"><span class="key-call-label">Key call:</span> I chose local storage instead of accounts or a backend so diary entries stay on the device. The trade-off is no automatic sync between devices, so I built export and restore for backup.</strong></p>
+            <p>Kahvihetki began as an experiment to learn React Native, starting out with Expo. The mobile apps came first, and the web version followed so people could use it without installing anything. I handled every part of it myself: concept, UX, design, development, and even the pastry descriptions.</p>
+          </div>
+          <div class="detail-actions">
+            <a class="btn primary" href="../kahvihetki/" target="_blank" rel="noopener">Open the app</a>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    
+    <div class="page">
+      <section class="section-body" aria-labelledby="gallery-title">
+        <div class="section-head"><h2 id="gallery-title">Gallery</h2></div>
+        <div class="gallery-grid">
+          <a href="../img/projects/kahvihetki/kahvihetki_detail.webp" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/kahvihetki/kahvihetki_detail.webp" alt="Dallaspulla's page, opened from the searchable pastry list: its story and drink pairing"></a>
+          <a href="../img/projects/kahvihetki/kahvihetki_diary.webp" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/kahvihetki/kahvihetki_diary.webp" alt="Diary entry for a coffee moment, with mood and notes"></a>
+          <a href="../img/projects/kahvihetki/kahvihetki_home.webp" target="_blank" rel="noopener"><img loading="lazy" src="../img/projects/kahvihetki/kahvihetki_home.webp" alt="Kahvihetki home screen with the suggestion of the moment"></a>
+        </div>
+      </section>
+    </div>
+
+    <div class="page">
+      <nav class="pn-nav" aria-label="More projects"></nav>
+    </div>
+  </main>
+
+  <div data-contact-strip class="page"></div>
+  <footer class="footer" data-footer data-base="../"></footer>
+
+  <script src="../js/project-nav.js"></script>
+  <script src="../js/site-partials.js"></script>
+  <script src="../js/lightbox.js"></script>
+  <script src="../gsap.min.js"></script>
+  <script>
+    var root = document.documentElement;
+    var toggle = document.querySelector('.theme-toggle');
+    var theme = localStorage.getItem('theme') || 'light';
+    function applyTheme(next) {
+      root.setAttribute('data-theme', next);
+      toggle.setAttribute('aria-pressed', next === 'dark' ? 'true' : 'false');
+    }
+    applyTheme(theme);
+    toggle.addEventListener('click', function () {
+      theme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      localStorage.setItem('theme', theme);
+      applyTheme(theme);
+      startGlowingAnimation();
+    });
+
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const heart = document.getElementById('heart');
+    const pulseHeartTL = gsap.timeline({ repeat: -1, yoyo: true, repeatDelay: 3, paused: true });
+    pulseHeartTL.to(heart, 0.3, { scale: 1.2, ease: Power1.easeInOut })
+      .to(heart, 0.3, { scale: 1, ease: Power1.easeInOut })
+      .to(heart, 0.3, { scale: 1.2, ease: Power1.easeInOut })
+      .to(heart, 0.3, { scale: 1, ease: Power1.easeInOut });
+    if (!prefersReduced) { pulseHeartTL.play(); }
+
+    const glowing = document.getElementById('glowing');
+    let glowingTL;
+    function isDark() { return root.getAttribute('data-theme') === 'dark'; }
+    function startGlowingAnimation() {
+      if (prefersReduced) { return; }
+      if (isDark()) {
+        if (!glowingTL) {
+          glowingTL = gsap.timeline();
+          glowingTL.set('#glowing', { opacity: 0 });
+          glowingTL.to('#glowing', { opacity: 1, duration: 0.5, ease: Power1.easeInOut });
+          glowingTL.to({}, { duration: 0.6, ease: Power1.easeInOut });
+          glowingTL.to('#glowing', { opacity: 0, duration: 0.4, ease: Power1.easeInOut });
+          glowingTL.to({}, { duration: 6, ease: Power1.easeInOut });
+        }
+        glowingTL.restart();
+      } else {
+        if (glowingTL) { glowingTL.kill(); glowingTL = null; }
+        gsap.set('#glowing', { opacity: 0 });
+      }
+    }
+    function restartGlowingAnimation() { startGlowingAnimation(); setTimeout(restartGlowingAnimation, 5000); }
+    if (!prefersReduced) { restartGlowingAnimation(); }
+  </script>
+  <script src="../js/motion-control.js"></script>
+  <script src="../js/bat.js"></script>
+  <script src="../js/fireflies.js"></script>
+  <script src="../js/cats.js"></script>
+</body>
+</html>
