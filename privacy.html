@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy notes for this website and interactive projects.">
+  <title>Privacy - Delilah Pavoni</title>
+  <link rel="icon" type="image/png" href="img/header.png">
+  <link rel="stylesheet" href="redesign.css">
+</head>
+<body>
+  <a class="skip-link" href="#top">Skip to content</a>
+  <header class="topbar">
+    <div class="page topbar-inner">
+      <a class="identity" href="index.html" aria-label="Home">
+        <span class="logo-wrap">
+          <img id="logo-portrait" src="img/header.png" width="150" height="150" alt="">
+        </span>
+        <span>Delilah Pavoni</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="projects.html">Work</a>
+        <a href="projects.html#play">Play</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch colour theme" aria-pressed="false"><span class="theme-knob" aria-hidden="true"></span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" tabindex="-1">
+    <div class="page">
+      <section class="section-body detail-hero privacy-page" aria-labelledby="privacy-title">
+        <h1 id="privacy-title">Privacy</h1>
+        <div class="prose privacy-copy" data-privacy-copy>
+          <p><strong>Visit counts.</strong> Some pages and projects on this site use GoatCounter to count visits. It records the page, the site you came from, browser, system, screen size, language and approximate location. In interactive projects, such as games, it may also count a few actions, such as starting or finishing a part.</p>
+          <p>GoatCounter uses no cookies and does not store your IP address. To avoid counting the same visit twice, it keeps your IP address and browser details in memory for up to 8 hours. Its servers are in Germany and Finland. More: <a href="https://www.goatcounter.com/privacy" target="_blank" rel="noopener">goatcounter.com/privacy</a></p>
+          <p>I do this out of legitimate interest in improving my projects (Art. 6(1)(f) GDPR). You can object, ask about your data, or complain to your data protection authority.</p>
+          <p><strong>Saved in your browser.</strong> Some projects save your progress, settings and anything you type, such as a player name, in your own browser. This is never sent to me. Clearing this site's data in your browser deletes it.</p>
+          <p><strong>Contact:</strong> You can object or ask about your data through the <a href="index.html#contact">contact section</a>.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer" data-footer data-base=""></footer>
+  <script src="js/site-partials.js"></script>
+  <script>
+    var root = document.documentElement;
+    var toggle = document.querySelector('.theme-toggle');
+    var params = new URLSearchParams(location.search);
+    var requested = params.get('theme');
+    var theme = requested || localStorage.getItem('theme') || 'light';
+    function applyTheme(next) {
+      root.setAttribute('data-theme', next);
+      toggle.setAttribute('aria-pressed', next === 'dark' ? 'true' : 'false');
+    }
+    applyTheme(theme);
+    toggle.addEventListener('click', function () {
+      theme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      localStorage.setItem('theme', theme);
+      applyTheme(theme);
+    });
+  </script>
+</body>
+</html>

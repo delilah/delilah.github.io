@@ -68,6 +68,7 @@ window.SITE_FOOTER = {
     if (el.getAttribute('data-variant') === 'full') {
       html += '<p class="credits">' + f.creditHtml + '</p>';
     }
+    html += '<p class="footer-links"><a href="' + base + 'privacy.html" data-privacy-link>Privacy</a></p>';
     el.innerHTML = html;
 
     /* click the heart: a quick beat, then tiny hearts drift up and fade */
@@ -102,6 +103,107 @@ window.SITE_FOOTER = {
       }
     });
   });
+})();
+
+(function () {
+  var dialog = null;
+  var copyPromise = null;
+  var isOpening = false;
+
+  function buildDialog() {
+    dialog = document.createElement('dialog');
+    dialog.className = 'privacy-dialog';
+    dialog.setAttribute('aria-labelledby', 'privacy-dialog-title');
+    dialog.innerHTML =
+      '<div class="privacy-dialog-inner">' +
+      '<div class="privacy-dialog-top">' +
+      '<h2 id="privacy-dialog-title">Privacy</h2>' +
+      '<button class="privacy-dialog-close" type="button" aria-label="Close privacy notes">' +
+      '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">' +
+      '<path d="M3 3l10 10M13 3L3 13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>' +
+      '</svg>' +
+      '</button>' +
+      '</div>' +
+      '<div class="privacy-dialog-copy prose" data-privacy-dialog-copy></div>' +
+      '</div>';
+    document.body.appendChild(dialog);
+    dialog.querySelector('.privacy-dialog-close').addEventListener('click', closeDialog);
+    dialog.addEventListener('click', closeOnBackdrop);
+    dialog.addEventListener('close', unlockPage);
+  }
+
+  function closeDialog() {
+    if (dialog.open) { dialog.close(); }
+  }
+
+  function closeOnBackdrop(event) {
+    if (event.target !== dialog) { return; }
+    var box = dialog.getBoundingClientRect();
+    var inside = event.clientX >= box.left && event.clientX <= box.right &&
+      event.clientY >= box.top && event.clientY <= box.bottom;
+    if (!inside) { closeDialog(); }
+  }
+
+  function unlockPage() {
+    document.body.classList.remove('privacy-dialog-lock');
+  }
+
+  function readPrivacyPage(response) {
+    if (!response.ok) { throw new Error('The privacy page could not be loaded.'); }
+    return response.text();
+  }
+
+  function readPrivacyCopy(html, url) {
+    var parsed = new DOMParser().parseFromString(html, 'text/html');
+    var copy = parsed.querySelector('[data-privacy-copy]');
+    if (!copy) { throw new Error('The privacy copy is missing.'); }
+    copy.querySelectorAll('a[href]').forEach(function absolutizeLink(link) {
+      link.setAttribute('href', new URL(link.getAttribute('href'), url).href);
+    });
+    return copy.innerHTML;
+  }
+
+  function loadPrivacyCopy(url) {
+    if (!copyPromise) {
+      copyPromise = window.fetch(url).then(readPrivacyPage).then(function readCopy(html) {
+        return readPrivacyCopy(html, url);
+      });
+    }
+    return copyPromise;
+  }
+
+  function openPrivacyDialog(trigger) {
+    if (isOpening) { return; }
+    isOpening = true;
+    if (!dialog) { buildDialog(); }
+    var copy = dialog.querySelector('[data-privacy-dialog-copy]');
+    copy.innerHTML = '<p>Loading privacy notes.</p>';
+    loadPrivacyCopy(trigger.href).then(function showPrivacyCopy(html) {
+      isOpening = false;
+      copy.innerHTML = html;
+      if (!dialog.open) {
+        dialog.showModal();
+        document.body.classList.add('privacy-dialog-lock');
+      }
+      dialog.querySelector('.privacy-dialog-close').focus();
+    }).catch(function usePrivacyPage() {
+      isOpening = false;
+      window.location.href = trigger.href;
+    });
+  }
+
+  function openFromLink(event) {
+    if (!(event.target instanceof Element)) { return; }
+    var trigger = event.target.closest('[data-privacy-link]');
+    if (!trigger) { return; }
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) { return; }
+    var testDialog = document.createElement('dialog');
+    if (!window.fetch || !window.DOMParser || typeof testDialog.showModal !== 'function') { return; }
+    event.preventDefault();
+    openPrivacyDialog(trigger);
+  }
+
+  document.addEventListener('click', openFromLink);
 })();
 
 
